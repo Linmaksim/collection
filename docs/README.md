@@ -1,9 +1,9 @@
 # 收藏倉庫說明文件備份（docs/）
 
-這是 2026-11-28 從 GitHub 收藏的 143 個條目裡備份的說明文件（主要是各倉庫的 README 原文，未改動）。
+這是 2026-11-29 從 GitHub 收藏的 144 個條目裡備份的說明文件（主要是各倉庫的 README 原文，未改動）。
 備份目的：有些原倉庫會被作者刪掉或封鎖，先存一份在我們自己的倉庫裡。
 
-- 成功備份：134 個倉庫
+- 成功備份：135 個倉庫
 - 未備份：8 個官網連結（沒有 GitHub 倉庫）、1 個 AvPlay（原倉庫已被 GitHub 封鎖，取不到）
 - 每份文件的來源連結與授權以原倉庫為準；檔案內容為備份當天的原文，之後原倉庫若有更新，這裡不會自動同步。
 - 目錄結構：`docs/<作者>/<倉庫>/README.md`
@@ -125,6 +125,7 @@
 - [Pi-hole](https://github.com/pi-hole/pi-hole) — 備份：[docs/pi-hole/pi-hole/README.md](./pi-hole/pi-hole/README.md)
 - [Win11Debloat](https://github.com/Raphire/Win11Debloat) — 備份：[docs/Raphire/Win11Debloat/README.md](./Raphire/Win11Debloat/README.md)
 - [WinRust](https://github.com/Lemxy/WinRust) — 備份：[docs/Lemxy/WinRust/README.md](./Lemxy/WinRust/README.md)
+- [Windhawk](https://github.com/ramensoftware/windhawk) — 備份：[docs/ramensoftware/windhawk/README.md](./ramensoftware/windhawk/README.md)
 - [CF-Server-Monitor](https://github.com/huilang-me/CF-Server-Monitor) — 備份：[docs/huilang-me/CF-Server-Monitor/README.md](./huilang-me/CF-Server-Monitor/README.md)
 - [Wireless-Device-Battery-Monitor](https://github.com/ferloom/Wireless-Device-Battery-Monitor) — 備份：[docs/ferloom/Wireless-Device-Battery-Monitor/README.md](./ferloom/Wireless-Device-Battery-Monitor/README.md)
 - [Awesome Android Root](https://github.com/awesome-android-root/awesome-android-root) — 備份：[docs/awesome-android-root/awesome-android-root/README.md](./awesome-android-root/awesome-android-root/README.md)
