@@ -1,9 +1,9 @@
 # 收藏倉庫說明文件備份（docs/）
 
-這是 2026-11-29 從 GitHub 收藏的 144 個條目裡備份的說明文件（主要是各倉庫的 README 原文，未改動）。
+這是 2026-11-29 從 GitHub 收藏的 146 個條目裡備份的說明文件（主要是各倉庫的 README 原文，未改動）。
 備份目的：有些原倉庫會被作者刪掉或封鎖，先存一份在我們自己的倉庫裡。
 
-- 成功備份：135 個倉庫
+- 成功備份：137 個倉庫
 - 未備份：8 個官網連結（沒有 GitHub 倉庫）、1 個 AvPlay（原倉庫已被 GitHub 封鎖，取不到）
 - 每份文件的來源連結與授權以原倉庫為準；檔案內容為備份當天的原文，之後原倉庫若有更新，這裡不會自動同步。
 - 目錄結構：`docs/<作者>/<倉庫>/README.md`
@@ -32,6 +32,7 @@
 - [書源合集（wpzwdz）](https://github.com/wpzwdz/shuyuan-bak) — 備份：[docs/wpzwdz/shuyuan-bak/README.md](./wpzwdz/shuyuan-bak/README.md)
 - [EhSyringe](https://github.com/EhTagTranslation/EhSyringe) — 備份：[docs/EhTagTranslation/EhSyringe/README.md](./EhTagTranslation/EhSyringe/README.md)
 - [OuonnkiTV](https://github.com/Ouonnki/OuonnkiTV) — 備份：[docs/Ouonnki/OuonnkiTV/README.md](./Ouonnki/OuonnkiTV/README.md)
+- [CatTV](https://github.com/cx342662/CatTV) — 備份：[docs/cx342662/CatTV/README.md](./cx342662/CatTV/README.md)
 
 ## 下載工具
 
@@ -52,6 +53,7 @@
 - [agency-agents](https://github.com/msitarzewski/agency-agents) — 備份：[docs/msitarzewski/agency-agents/README.md](./msitarzewski/agency-agents/README.md)
 - [prompts.chat](https://github.com/f/prompts.chat) — 備份：[docs/f/prompts.chat/README.md](./f/prompts.chat/README.md)
 - [Nano Banana Pro 提示詞庫](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) — 備份：[docs/YouMind-OpenLab/awesome-nano-banana-pro-prompts/README.md](./YouMind-OpenLab/awesome-nano-banana-pro-prompts/README.md)
+- [memory-curator](https://github.com/Rick-newbit/memory-curator) — 備份：[docs/Rick-newbit/memory-curator/README.md](./Rick-newbit/memory-curator/README.md)
 
 ## AI 程式與開發工具
 

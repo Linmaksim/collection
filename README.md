@@ -6,9 +6,9 @@
 
 ## 目錄
 
-- [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV
+- [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
-- [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫
+- [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator
 - [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、QySuperBot、botdrop-android、Python 練習、dsh-Go
 - [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
@@ -42,6 +42,7 @@
 | [書源合集（wpzwdz）](https://github.com/wpzwdz/shuyuan-bak) ⭐1 · 手機 | 閱讀 App 書源合集，與 shidahuilang 的備份內容相同。（GPL-3.0） | 久未更新 |
 | [EhSyringe](https://github.com/EhTagTranslation/EhSyringe) ⭐3,799 · 手機 | E 站注射器：把中文翻譯注入到 E 站體內。（TypeScript，MIT） | 活躍 |
 | [OuonnkiTV](https://github.com/Ouonnki/OuonnkiTV) ⭐1,337 | 一鍵搭建個人影視站，支援 Vercel 自動部署，基於 LibreTV 修改；聚合搜索、流暢播放、TMDB 智能匹配、收藏管理、視頻源訂閱、觀看歷史、響應式設計、多端適配。只提供前端、不托管任何影片，視頻源要自己配。（TypeScript，Apache-2.0） | 尚可 |
+| [CatTV](https://github.com/cx342662/CatTV) ⭐42 | TVBox 一脈的開源影音播放器（Kotlin，AGPL-3.0），基於 AVBox 二次開發；極簡 UI、沉浸式大屏體驗，自己加源、不內置內容，支援本地播放與點播、直播源。最新 v1.3.6（2026-11-27），[TV 版 APK 直下](https://github.com/cx342662/CatTV/releases/download/tv-arm32-v72/CatTV-TV-ARM32-v72.apk)（ARM32，X96X9 盒子能裝） | 活躍 |
 ## 下載工具
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
@@ -62,6 +63,7 @@
 | [agency-agents](https://github.com/msitarzewski/agency-agents) ⭐170,596 · 電腦 | 一整套 AI 代理團隊（Shell，MIT）：前端、社群、寫作等各路專家，帶人設、流程與交付物。 | 活躍 |
 | [prompts.chat](https://github.com/f/prompts.chat) ⭐178,751 · 手機＋電腦 | 前身 Awesome ChatGPT Prompts 的社群提示詞庫，10,000 多條提示詞，寫作、編程、做圖、視頻、研究都有；提示詞資料 CC0 公共領域，複用不用問人；也能當 MCP 伺服器接進 Claude Code，讓 agent 做任務時自己查。網站免登入可搜，開源可自架。 | 活躍 |
 | [Nano Banana Pro 提示詞庫](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) ⭐13,893 · 手機＋電腦 | Nano Banana Pro（Google Gemini 生圖）提示詞庫，10,000 多條、每條附成圖，16 種語言；網站畫廊免登入可搜、按分類篩。CC BY 4.0 授權，複用要註明出處。 | 活躍 |
+| [memory-curator（記憶整理）](https://github.com/Rick-newbit/memory-curator) ⭐31 · 手機＋電腦 | 給 AI 助手用的長期記憶整理 skill（純 Markdown，MIT）：每條記憶只寫「時間戳＋一句話事實」，按「下次在什麼場景會用到」分七大類（用戶／規矩／方法／信息／事項／決策／收藏），舊的被推翻只打「已過時」標記留著不刪，刪除一定要主人先點頭；附失效判斷邏輯參考檔。 | 活躍 |
 ## AI 程式與開發工具
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
