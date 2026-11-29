@@ -9,7 +9,7 @@
 - [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
 - [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator
-- [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、QySuperBot、botdrop-android、Python 練習、dsh-Go
+- [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca
 - [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
 - [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini
@@ -84,6 +84,7 @@
 | [botdrop-android](https://github.com/zhixianio/botdrop-android) ⭐397 · 手機 | 在安卓手機上跑 AI 代理：不用終端、不用命令列，跟著引導設定就行。（Java，GPL-3.0） | 尚可 |
 | [Python 練習](https://github.com/Zy143L/python) ⭐383 · 電腦 | Python 練習。 | 停更 |
 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ⭐33,253 · 手機 | dsh-go：DeepSeek Harness 裝進口袋，手機本機運行，也能遙控電腦。平板上已升到 v1.4.0。（Dart，AGPL-3.0） | 活躍 |
+| [Orca](https://github.com/stablyai/orca) ⭐143,600 · 電腦 | 開源智能體開發環境（TypeScript，MIT）：一個訂閱帶一隊寫程式的 AI 智能體並行跑，各在獨立 git worktree，做完可並排比較、合併最好的一份；免費、無付費檔。macOS（Intel＋Apple Silicon）／Windows／Linux／iOS／Android。最新 v1.4.281（2026-11-28）。 | 2026-11-29 |
 ## 內容創作
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |

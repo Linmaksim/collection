@@ -1,9 +1,9 @@
 # 收藏倉庫說明文件備份（docs/）
 
-這是 2026-11-29 從 GitHub 收藏的 146 個條目裡備份的說明文件（主要是各倉庫的 README 原文，未改動）。
+這是 2026-11-29 從 GitHub 收藏的 147 個條目裡備份的說明文件（主要是各倉庫的 README 原文，未改動）。
 備份目的：有些原倉庫會被作者刪掉或封鎖，先存一份在我們自己的倉庫裡。
 
-- 成功備份：137 個倉庫
+- 成功備份：138 個倉庫
 - 未備份：8 個官網連結（沒有 GitHub 倉庫）、1 個 AvPlay（原倉庫已被 GitHub 封鎖，取不到）
 - 每份文件的來源連結與授權以原倉庫為準；檔案內容為備份當天的原文，之後原倉庫若有更新，這裡不會自動同步。
 - 目錄結構：`docs/<作者>/<倉庫>/README.md`
@@ -74,6 +74,7 @@
 - [botdrop-android](https://github.com/zhixianio/botdrop-android) — 備份：[docs/zhixianio/botdrop-android/README.md](./zhixianio/botdrop-android/README.md)
 - [Python 練習](https://github.com/Zy143L/python) — 備份：[docs/Zy143L/python/README.md](./Zy143L/python/README.md)
 - [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 備份：[docs/ccch1mneyyy/dsh-Go/README.md](./ccch1mneyyy/dsh-Go/README.md)
+- [Orca](https://github.com/stablyai/orca) — 備份：[docs/stablyai/orca/README.md](./stablyai/orca/README.md)
 
 ## 內容創作
 
