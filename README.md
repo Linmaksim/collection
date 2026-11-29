@@ -10,7 +10,7 @@
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
 - [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator
 - [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca
-- [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill
+- [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
 - [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini
 - [投資看盤](#投資看盤) — twradar、趨勢判斷工作台、everything-claude-trading、easy-stock
@@ -101,6 +101,7 @@
 | [Marp](https://github.com/marp-team/marp-cli) ⭐3,953 · 電腦 | Marp 的命令列工具，Markdown 文章直接轉成投影片（HTML／PDF／PPT）。MIT 開源。 | 尚可 |
 | [BackgroundMattingV2](https://github.com/PeterL1n/BackgroundMattingV2) ⭐7,216 · 電腦 | 即時高解析度背景去背（Python，MIT），人像摳圖不用綠幕。 | 停更 |
 | [voice-skill](https://github.com/getlago/inside-lago-voice-skill) ⭐320 · 電腦 | 教 AI 寫得像你自己的框架：寫得像你，而不是寫得比你更好。 | 久未更新 |
+| [AutoClip](https://github.com/zhouxiaoka/autoclip) ⭐18,262 · 電腦 | 開源 AI 長視頻自動剪短視頻工具，貼連結一鍵出片，自動生成字幕、封面和發布文案，適配抖音、小紅書、TikTok、Reels、YouTube Shorts；本地剪輯渲染、可接 MCP 供 AI 代理調用；18,262 星、MIT | 2026-11-29 |
 ## 自媒體發布
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |

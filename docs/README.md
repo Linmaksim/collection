@@ -1,9 +1,9 @@
 # 收藏倉庫說明文件備份（docs/）
 
-這是 2026-11-29 從 GitHub 收藏的 147 個條目裡備份的說明文件（主要是各倉庫的 README 原文，未改動）。
+這是 2026-11-29 從 GitHub 收藏的 148 個條目裡備份的說明文件（主要是各倉庫的 README 原文，未改動）。
 備份目的：有些原倉庫會被作者刪掉或封鎖，先存一份在我們自己的倉庫裡。
 
-- 成功備份：138 個倉庫
+- 成功備份：139 個倉庫
 - 未備份：8 個官網連結（沒有 GitHub 倉庫）、1 個 AvPlay（原倉庫已被 GitHub 封鎖，取不到）
 - 每份文件的來源連結與授權以原倉庫為準；檔案內容為備份當天的原文，之後原倉庫若有更新，這裡不會自動同步。
 - 目錄結構：`docs/<作者>/<倉庫>/README.md`
@@ -91,6 +91,7 @@
 - [Marp](https://github.com/marp-team/marp-cli) — 備份：[docs/marp-team/marp-cli/README.md](./marp-team/marp-cli/README.md)
 - [BackgroundMattingV2](https://github.com/PeterL1n/BackgroundMattingV2) — 備份：[docs/PeterL1n/BackgroundMattingV2/README.md](./PeterL1n/BackgroundMattingV2/README.md)
 - [voice-skill](https://github.com/getlago/inside-lago-voice-skill) — 備份：[docs/getlago/inside-lago-voice-skill/README.md](./getlago/inside-lago-voice-skill/README.md)
+- [AutoClip](https://github.com/zhouxiaoka/autoclip) — 備份：[docs/zhouxiaoka/autoclip/README.md](./zhouxiaoka/autoclip/README.md)
 
 ## 自媒體發布
 
