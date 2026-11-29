@@ -15,7 +15,7 @@
 - [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini
 - [投資看盤](#投資看盤) — twradar、趨勢判斷工作台、everything-claude-trading、easy-stock
 - [辦公效率](#辦公效率) — Univer、Linkit、Perplexity、琦琦輸入法、sniplite、kiss-translator、github-chinese、FluentRead
-- [系統與網路](#系統與網路) — Pi-hole、Win11Debloat、WinRust、Windhawk、CF-Server-Monitor、Wireless-Device-Battery-Monitor、Awesome Android Root、karing、android-ad-cleaner、cleanyourtv、dailycheckin、qinglong、ios_rule_script、FlClash、GeoIP2-CN、wechat-bridge、JDMemberCloseAccount、jd_yun、JD-Script、schedule-jd、jd_sign_bot、jd-code-assist、淘金幣（JavisPeng、zero205、自己）、TikTok-Unlock、Loon 配置、節點一鍵腳本、CleanMyPc、TelegramGroup、Shadowrocket、Shadowrocket-First、Quantumult_X、Script、QuantumultX（w37fhy、id77、Orz-3、songyangzz）、Adblock4limbo、Profiles4limbo、QuantumultX-Script、rules、Quantumult-X、Rules-For-Quantumult-X、scripts、boxjs-doc、Rules、ND-AD、AdBlockByIOS、Scriptable（anker1209、dompling、gideonsenku）、Tampermonkey、GM_script、Profiles、enen、Script、server-chan、c1yy.github.io
+- [系統與網路](#系統與網路) — Pi-hole、Win11Debloat、WinRust、Windhawk、CF-Server-Monitor、Wireless-Device-Battery-Monitor、Awesome Android Root、karing、android-ad-cleaner、cleanyourtv、dailycheckin、qinglong、ios_rule_script、Perfect-Rules、FlClash、GeoIP2-CN、wechat-bridge、JDMemberCloseAccount、jd_yun、JD-Script、schedule-jd、jd_sign_bot、jd-code-assist、淘金幣（JavisPeng、zero205、自己）、TikTok-Unlock、Loon 配置、節點一鍵腳本、CleanMyPc、TelegramGroup、Shadowrocket、Shadowrocket-First、Quantumult_X、Script、QuantumultX（w37fhy、id77、Orz-3、songyangzz）、Adblock4limbo、Profiles4limbo、QuantumultX-Script、rules、Quantumult-X、Rules-For-Quantumult-X、scripts、boxjs-doc、Rules、ND-AD、AdBlockByIOS、Scriptable（anker1209、dompling、gideonsenku）、Tampermonkey、GM_script、Profiles、enen、Script、server-chan、c1yy.github.io
 
 ## 影音娛樂
 | 名稱 | 簡介 | 更新 |
@@ -149,6 +149,7 @@
 | [dailycheckin](https://github.com/Sitoi/dailycheckin) ⭐8,773 · 電腦 | 基於 Docker／青龍面板／群暉的每日簽到腳本（Python，MIT，支援多帳號）：愛奇藝、Bilibili、百度貼吧、什麼值得買等。 | 尚可 |
 | [qinglong](https://github.com/whyour/qinglong) ⭐20,121 · 電腦 | 支援 Python3、JavaScript、Shell、TypeScript 的定時任務管理平台（JavaScript，Apache-2.0）。 | 活躍 |
 | [ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) ⭐28,814 · 手機 | iOS 分流規則、重寫規則與腳本合集（JavaScript，GPL-2.0），Quantumult X、Surge、Loon 等都能用。 | 尚可 |
+| [Perfect-Rules](https://github.com/n0de-sudo/Perfect-Rules) ⭐2,412 · 手機＋電腦 | 阿爾忒彌斯實驗室維護的代理分流配置：Clash Mi／Clash／Mihomo、Shadowrocket、FlClash、V2rayN 一鍵導入，國內直連、海外代理、AI 與 YouTube 專用策略、廣告攔截、DNS 防洩漏。無開源協議；README 開頭推九雲機場帶優惠碼。 | 尚可 |
 | [FlClash](https://github.com/Vialibrex/FlClash) ⭐65,901 · 手機＋電腦 | 基於 ClashMeta 的多平台代理客戶端（Dart，GPL-3.0），簡單好用、開源無廣告。 | 活躍 |
 | [GeoIP2-CN](https://github.com/Hackl0us/GeoIP2-CN) ⭐7,464 · 電腦 | 小巧精悍、準確、實用的 GeoIP2 資料庫（Go，GPL-3.0）。 | 活躍 |
 | [wechat-bridge](https://github.com/Liu-zhongxian/wechat-bridge) ⭐68 · 電腦 | 微信官方 iLink 橋接：文本、圖片、影片、檔案雙向收發。我們現在用的就是它。（Python，MIT） | 尚可 |

@@ -1,9 +1,9 @@
 # 收藏倉庫說明文件備份（docs/）
 
-這是 2026-11-29 從 GitHub 收藏的 148 個條目裡備份的說明文件（主要是各倉庫的 README 原文，未改動）。
+這是 2026-11-29 從 GitHub 收藏的 149 個條目裡備份的說明文件（主要是各倉庫的 README 原文，未改動）。
 備份目的：有些原倉庫會被作者刪掉或封鎖，先存一份在我們自己的倉庫裡。
 
-- 成功備份：139 個倉庫
+- 成功備份：140 個倉庫
 - 未備份：8 個官網連結（沒有 GitHub 倉庫）、1 個 AvPlay（原倉庫已被 GitHub 封鎖，取不到）
 - 每份文件的來源連結與授權以原倉庫為準；檔案內容為備份當天的原文，之後原倉庫若有更新，這裡不會自動同步。
 - 目錄結構：`docs/<作者>/<倉庫>/README.md`
@@ -139,6 +139,7 @@
 - [dailycheckin](https://github.com/Sitoi/dailycheckin) — 備份：[docs/Sitoi/dailycheckin/README.md](./Sitoi/dailycheckin/README.md)
 - [qinglong](https://github.com/whyour/qinglong) — 備份：[docs/whyour/qinglong/README.md](./whyour/qinglong/README.md)
 - [ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) — 備份：[docs/blackmatrix7/ios_rule_script/README.md](./blackmatrix7/ios_rule_script/README.md)
+- [Perfect-Rules](https://github.com/n0de-sudo/Perfect-Rules) — 備份：[docs/n0de-sudo/Perfect-Rules/README.md](./n0de-sudo/Perfect-Rules/README.md)
 - [FlClash](https://github.com/Vialibrex/FlClash) — 備份：[docs/Vialibrex/FlClash/README.md](./Vialibrex/FlClash/README.md)
 - [GeoIP2-CN](https://github.com/Hackl0us/GeoIP2-CN) — 備份：[docs/Hackl0us/GeoIP2-CN/README.md](./Hackl0us/GeoIP2-CN/README.md)
 - [wechat-bridge](https://github.com/Liu-zhongxian/wechat-bridge) — 備份：[docs/Liu-zhongxian/wechat-bridge/README.md](./Liu-zhongxian/wechat-bridge/README.md)
