@@ -1,9 +1,9 @@
 # 收藏倉庫說明文件備份（docs/）
 
-這是從 GitHub 收藏的 151 個條目裡備份的說明文件（主要是各倉庫的 README 原文，未改動；其中 140 份於 2026-11-29 備份，水仙提示詞庫、小果影視於 2026-11-30 新增）。
+這是從 GitHub 收藏的 152 個條目裡備份的說明文件（主要是各倉庫的 README 原文，未改動；其中 140 份於 2026-11-29 備份，水仙提示詞庫、小果影視、Muse 實戰案例庫於 2026-11-30 新增）。
 備份目的：有些原倉庫會被作者刪掉或封鎖，先存一份在我們自己的倉庫裡。
 
-- 成功備份：142 個倉庫
+- 成功備份：143 個倉庫
 - 未備份：8 個官網連結（沒有 GitHub 倉庫）、1 個 AvPlay（原倉庫已被 GitHub 封鎖，取不到）
 - 每份文件的來源連結與授權以原倉庫為準；檔案內容為備份當天的原文，之後原倉庫若有更新，這裡不會自動同步。
 - 目錄結構：`docs/<作者>/<倉庫>/README.md`
@@ -56,6 +56,7 @@
 - [Nano Banana Pro 提示詞庫](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) — 備份：[docs/YouMind-OpenLab/awesome-nano-banana-pro-prompts/README.md](./YouMind-OpenLab/awesome-nano-banana-pro-prompts/README.md)
 - [memory-curator](https://github.com/Rick-newbit/memory-curator) — 備份：[docs/Rick-newbit/memory-curator/README.md](./Rick-newbit/memory-curator/README.md)
 - [水仙提示詞庫](https://github.com/BaYue-SYJ/shuixian-prompts) — 備份：[docs/BaYue-SYJ/shuixian-prompts/README.md](./BaYue-SYJ/shuixian-prompts/README.md)
+- [Muse 實戰案例庫](https://github.com/jaxxchen003/muse-use-cases) — 備份：[docs/jaxxchen003/muse-use-cases/README.md](./jaxxchen003/muse-use-cases/README.md)
 
 ## AI 程式與開發工具
 

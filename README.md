@@ -8,7 +8,7 @@
 
 - [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV、小果影視
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
-- [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫
+- [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫
 - [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca
 - [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
@@ -66,6 +66,7 @@
 | [Nano Banana Pro 提示詞庫](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) ⭐13,893 · 手機＋電腦 | Nano Banana Pro（Google Gemini 生圖）提示詞庫，10,000 多條、每條附成圖，16 種語言；網站畫廊免登入可搜、按分類篩。CC BY 4.0 授權，複用要註明出處。 | 活躍 |
 | [memory-curator（記憶整理）](https://github.com/Rick-newbit/memory-curator) ⭐31 · 手機＋電腦 | 給 AI 助手用的長期記憶整理 skill（純 Markdown，MIT）：每條記憶只寫「時間戳＋一句話事實」，按「下次在什麼場景會用到」分七大類（用戶／規矩／方法／信息／事項／決策／收藏），舊的被推翻只打「已過時」標記留著不刪，刪除一定要主人先點頭；附失效判斷邏輯參考檔。 | 活躍 |
 | [水仙提示詞庫](https://github.com/BaYue-SYJ/shuixian-prompts) ⭐595 · 手機＋電腦 | 中文 AI 繪畫提示詞庫，6,601 條、15 大類 79 細類，每條配效果圖，可搜尋、分類、一鍵複製；覆蓋 Midjourney、Stable Diffusion、Flux、ChatGPT、Gemini、即夢、可靈、豆包、海螺、文心一格；線上站免登入可逛，純靜態頁面、原始碼＋數據全部開源。署名使用授權，商用須先聯繫作者。 | 活躍 |
+| [Muse 實戰案例庫](https://github.com/jaxxchen003/muse-use-cases) ⭐188 · 手機＋電腦 | Meta 個人 AI 智能體 Muse 的真實高價值玩法合集，628 條案例、每天自動更新；分 7 類：省錢·賬單·索賠（101）、出行·旅行（68）、購物（74）、效率·自動化（213）、內容·創作（49）、開發·建站（64）、生意·維權（59）；每條附原帖連結與金額，核驗分原帖直鏈／聚合站交叉兩檔。Apache-2.0 開源，另有中英雙語線上預覽站。 | 活躍 |
 ## AI 程式與開發工具
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
