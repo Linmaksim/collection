@@ -70,7 +70,7 @@
 ## AI 程式與開發工具
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
-| [Cursor](https://cursor.com) · 電腦 | AI 寫程式編輯器，接案核心工具之一；免費 $0 不用綁卡，用量每週刷新，只能用自家模型（第三方模型要 Premium $30/月起）。必須裝桌面編輯器（Windows／macOS／Linux），等電腦連上裝免費版。 | — |
+| [Cursor](https://cursor.com) · 電腦 | AI 寫程式編輯器，接案核心工具之一；免費 $0 不用綁卡，用量每週刷新，只能用自家模型（第三方模型要 Premium $30/月起）。必須裝桌面編輯器（Windows／macOS／Linux），等電腦連上裝免費版，[下載](https://cursor.com/download)。 | — |
 | [Bolt.new](https://bolt.new) · 手機＋電腦 | 說話就能建網站，零程式碼；免費每月 100 萬 tokens、每天上限 30 萬，不用綁卡，官網原話「Free forever, no card required」；成品帶 Bolt 品牌、不能綁自己域名，只能當接案 demo。網頁版，現在就能用。 | — |
 | [LocModel](https://locmodel.com) · 電腦 | 本地 AI 一鍵部署工具，自動識別電腦硬體、推薦能跑的開源模型，一鍵裝好 llama.cpp 推理引擎；線上下載 HuggingFace 模型或導入本地 GGUF，斷網也能跑。還整合本地畫圖（Z-Image Turbo、FLUX.2 klein）、本地視頻生成（Wan2.2）、Agent（讀寫文件、跑 Python／PowerShell）。Windows／macOS／Linux。最新 v3.1.0（2026-11-15），[官網下載](https://locmodel.com) | — |
 | [ModelScope](https://github.com/modelscope/modelscope) ⭐9,231 · 手机＋电脑 | 阿里巴巴的开源“模型即服务”平台，含模型库、数据集、创空间（可直接在线体验的小应用）；中文界面，覆盖文生文、文生图、文生视频、语音合成、语音识别、抠图等；创空间里 BRIA RMBG 3.0 智能抠图、TTS 文字转语音、文生像素画、实时语音对话、文生图编辑可直接玩。Apache-2.0 开源。官网 https://www.modelscope.cn/ 。 | 活躍 |
