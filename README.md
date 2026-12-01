@@ -6,7 +6,7 @@
 
 ## 目錄
 
-- [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV、小果影視
+- [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV、小果影視、HGhub
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
 - [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫
 - [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca
@@ -44,6 +44,7 @@
 | [OuonnkiTV](https://github.com/Ouonnki/OuonnkiTV) ⭐1,337 | 一鍵搭建個人影視站，支援 Vercel 自動部署，基於 LibreTV 修改；聚合搜索、流暢播放、TMDB 智能匹配、收藏管理、視頻源訂閱、觀看歷史、響應式設計、多端適配。只提供前端、不托管任何影片，視頻源要自己配。（TypeScript，Apache-2.0） | 尚可 |
 | [CatTV](https://github.com/cx342662/CatTV) ⭐42 | TVBox 一脈的開源影音播放器（Kotlin，AGPL-3.0），基於 AVBox 二次開發；極簡 UI、沉浸式大屏體驗，自己加源、不內置內容，支援本地播放與點播、直播源。最新 v1.3.6（2026-11-27），[TV 版 APK 直下](https://github.com/cx342662/CatTV/releases/download/tv-arm32-v72/CatTV-TV-ARM32-v72.apk)（ARM32，X96X9 盒子能裝） | 活躍 |
 | [小果影視](https://github.com/Xanerix/guoapp) ⭐2,462 · 手機＋電腦 | Flutter 多端獨立影視 App（手機／平板／電腦／電視），改編自 fish2018 源碼；內建紅果站源，其他站源以模組安裝；發現／搜尋／播放（紅果彈幕）／追劇（每 30 分鐘查更新）／下載轉 mp4／多用戶／備份／代理。GPL-3.0 開源。最新 2.0.4+116（2026-11-27），[平板 arm64 APK 直下](https://github.com/Xanerix/guoapp/releases/download/app-v2.0.4-116/guoapp-2.0.4%2B116-arm64-v8a.apk)（34.1 MB）。開發階段，數據可能在更新時遺失；模組商店有「限制級」成人內容；作者聲明勿公開宣傳。 | 活躍 |
+| [HGhub](https://github.com/Minireel/HGhub) ⭐12,495 · 手機＋電腦 | 插件式通用視頻播放器（Rust＋Tauri 2＋React），不內置內容源、沒有官方源列表，需自行導入 JS 插件；支援 HLS、多來源搜索、本地片庫、直播、信息流。Windows／Android／macOS／iOS／Linux 全平台。最新 v0.0.6（2026-11-28），[APK 直下（arm64，盒子用這個）](https://github.com/Minireel/HGhub/releases/download/v0.0.6/HGhub_0.0.6_arm64.apk)。非商業授權（PolyForm Noncommercial）。 | 活躍 |
 ## 下載工具
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
