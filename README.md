@@ -88,7 +88,7 @@
 | [叠号](https://github.com/ldjx7/multi-agent-account-manager) ⭐359 · 手機＋電腦 | 跨平台（macOS／Windows／Android／iOS）AI 助手多帳號隔離與快速切換工具（Tauri 2 + Rust）；Muse、Hark 各帳號獨立會話、獨立 Cookie，一鍵切換並同步剩餘額度；多帳號群聊協作（並行討論、評審流、A2A 接力），可拉 Muse、Hark、外部 API／本地 CLI 工具同群協作；局域網掃碼 AES-256-GCM 端到端加密同步。Apache-2.0 開源。最新 v0.2.0（2026-11-26）。 | 活躍 |
 | [nanoMuse](https://github.com/nano-muse/nanoMuse) ⭐3,746 · 手機＋電腦 | 開源個人 AI 助手（Kotlin，GPL-3.0）：一個有名字、有形象的助手，幫你做事、關掉 App 也繼續跑、記得你，做不可逆的事之前先問你；Android、iPhone、Windows、macOS、Linux、瀏覽器都能用。 | 活躍 |
 | [deer-flow](https://github.com/Linmaksim/deer-flow) ⭐1 · 電腦 | 開源長時程 SuperAgent：研究、寫程式、創作，沙箱、記憶、工具、子代理、訊息閘道一應俱全，能處理幾分鐘到幾小時的任務。自己的 fork。（MIT） | 活躍 |
-| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) ⭐28,497 · 電腦 | 開源 Grok Bot 替代品：給機器人配一台虛擬機用。（TypeScript，Apache-2.0） | 活躍 |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) ⭐29,658 · 電腦 | 開源版 Grok Bot／Muse／Cue：聊天軟體，每個聯絡人都是真的 AI agent，底層跑自己電腦上的 Claude、Codex 或 Grok CLI，各有自己的模型、雲電腦與接的 App（Gmail、Slack、GitHub、Notion 等 500+），資料存本地、動手前先問你。Mac 有 Intel 版 .dmg、Windows 也有安裝包，介面已有完整繁體中文；需自備 CLI 登入與訂閱。最新 0.1.190。（TypeScript，Apache-2.0） | 活躍 |
 | [QySuperBot](https://github.com/qianyubtc/QySuperBot) ⭐7 · 電腦 | 芊羽超級機器人：聚合管理 Telegram、QQ、幣安聊天室，支援訊息同步、回覆與常規機器人功能。（TypeScript，MIT） | 活躍 |
 | [botdrop-android](https://github.com/zhixianio/botdrop-android) ⭐397 · 手機 | 在安卓手機上跑 AI 代理：不用終端、不用命令列，跟著引導設定就行。（Java，GPL-3.0） | 尚可 |
 | [Python 練習](https://github.com/Zy143L/python) ⭐383 · 電腦 | Python 練習。 | 停更 |
