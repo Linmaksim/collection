@@ -12,7 +12,7 @@
 - [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca
 - [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
-- [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini
+- [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits
 - [投資看盤](#投資看盤) — twradar、趨勢判斷工作台、everything-claude-trading、easy-stock
 - [辦公效率](#辦公效率) — Univer、Linkit、Perplexity、琦琦輸入法、sniplite、kiss-translator、github-chinese、FluentRead
 - [系統與網路](#系統與網路) — Pi-hole、Win11Debloat、WinRust、Windhawk、CF-Server-Monitor、Wireless-Device-Battery-Monitor、Awesome Android Root、karing、android-ad-cleaner、cleanyourtv、dailycheckin、qinglong、ios_rule_script、Perfect-Rules、FlClash、GeoIP2-CN、wechat-bridge、JDMemberCloseAccount、jd_yun、JD-Script、schedule-jd、jd_sign_bot、jd-code-assist、淘金幣（JavisPeng、zero205、自己）、TikTok-Unlock、Loon 配置、節點一鍵腳本、CleanMyPc、TelegramGroup、Shadowrocket、Shadowrocket-First、Quantumult_X、Script、QuantumultX（w37fhy、id77、Orz-3、songyangzz）、Adblock4limbo、Profiles4limbo、QuantumultX-Script、rules、Quantumult-X、Rules-For-Quantumult-X、scripts、boxjs-doc、Rules、ND-AD、AdBlockByIOS、Scriptable（anker1209、dompling、gideonsenku）、Tampermonkey、GM_script、Profiles、enen、Script、server-chan、c1yy.github.io
@@ -119,6 +119,17 @@
 | [Refero Styles](https://styles.refero.design/) · 手機＋電腦 | 2000 多套知名產品的設計系統，每套含配色、字體、間距、組件，附一份 DESIGN.md 可直接餵給 Cursor、Claude Code、Codex、v0、Lovable。收錄 Apple、Linear、Raycast、Superhuman、Perplexity、Figma、Cursor、Wise、Intercom 等產品風格。 | — |
 | [IconResource](https://github.com/luestr/IconResource) ⭐200 · 手機 | 收集整理的 iOS 應用圖標與部分網站圖標。（NOASSERTION） | 尚可 |
 | [mini](https://github.com/Orz-3/mini) ⭐2,211 · 手機 | mini icon 圖標合集。 | 久未更新 |
+| [Mobbin](https://mobbin.com) · 手機＋電腦 | 60 多萬個已上線 App 與網站的真實介面與完整業務流程（註冊、支付、搜尋等），可按流程、元件、產業篩選；免費版可看部分內容，完整版付費訂閱，另有給 Agent 用的 MCP。 | 活躍 |
+| [Lapa Ninja](https://www.lapa.ninja) · 手機＋電腦 | 7,554 個落地頁設計靈感合集（自 2015 年起），附完整網站截圖與錄影，可按行業篩選；另有設計文章、免費設計書籍與模板。免費瀏覽。 | — |
+| [Minimal Gallery](https://minimal.gallery) · 手機＋電腦 | 手選極簡風格網站精選，按 AI／作品集／新創／電商等分類，每週出新；專練減法設計、留白比例與排版節奏。免費瀏覽。 | 活躍 |
+| [Dark Design](https://www.dark.design) · 手機＋電腦 | 深色主題網站合集，學暗色模式的對比度、層級、微光與漸變處理。免費瀏覽。 | 尚可 |
+| [Design Spells](https://designspells.com) · 手機＋電腦 | 專收讓人眼前一亮的微交互、按鈕反饋與互動彩蛋（已有 356 條），給產品加一點細節質感。免費瀏覽。 | 活躍 |
+| [The Shape of AI](https://www.shapeof.ai) · 手機＋電腦 | 系統整理 AI 產品的交互模式（引導、思考鏈、引用溯源、人機控制權等 60 多種），做 AI 產品必看。免費瀏覽。 | — |
+| [Recent Design](https://recent.design) · 手機＋電腦 | 前沿大膽的網頁與動效設計合集（原 Godly），適合突破常規找視覺衝擊。免費瀏覽。 | — |
+| [CTA Gallery](https://www.cta.gallery) · 手機＋電腦 | 專收高轉化 CTA 按鈕與行動區塊，研究主次按鈕層級與行動文案，可按行業篩選。免費瀏覽。 | — |
+| [Typewolf](https://www.typewolf.com) · 手機＋電腦 | 專注字體選擇與搭配實例，每天一篇「今日網站」拆解字體、字號、字重與行距；另有字體排版課程與書單。免費瀏覽，課程付費。 | 久未更新 |
+| [Best Designs on X](https://bestdesignsonx.com) · 手機＋電腦 | 聚合 X 上設計師分享的最新界面與動效實驗，直接看一線獨立設計師的玩法。免費瀏覽。 | — |
+| [React Bits](https://github.com/DavidHDev/react-bits) ⭐53,097 · 電腦 | 開源動效組件庫（文字動畫、背景特效、交互反饋），線上調參預覽，複製原始碼或用 CLI 安裝，直接餵給 Agent 寫代碼。[官網](https://reactbits.dev)。MIT + Commons Clause 開源免費。 | 活躍 |
 ## 投資看盤
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
