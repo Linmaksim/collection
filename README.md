@@ -8,11 +8,11 @@
 
 - [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV、小果影視、HGhub
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
-- [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫
+- [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills
 - [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca
 - [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
-- [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits
+- [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits、Awesome Design MD
 - [投資看盤](#投資看盤) — twradar、趨勢判斷工作台、everything-claude-trading、easy-stock
 - [辦公效率](#辦公效率) — Univer、Linkit、Perplexity、琦琦輸入法、sniplite、kiss-translator、github-chinese、FluentRead
 - [系統與網路](#系統與網路) — Pi-hole、Win11Debloat、WinRust、Windhawk、CF-Server-Monitor、Wireless-Device-Battery-Monitor、Awesome Android Root、karing、android-ad-cleaner、cleanyourtv、dailycheckin、qinglong、ios_rule_script、Perfect-Rules、FlClash、GeoIP2-CN、wechat-bridge、JDMemberCloseAccount、jd_yun、JD-Script、schedule-jd、jd_sign_bot、jd-code-assist、淘金幣（JavisPeng、zero205、自己）、TikTok-Unlock、Loon 配置、節點一鍵腳本、CleanMyPc、TelegramGroup、Shadowrocket、Shadowrocket-First、Quantumult_X、Script、QuantumultX（w37fhy、id77、Orz-3、songyangzz）、Adblock4limbo、Profiles4limbo、QuantumultX-Script、rules、Quantumult-X、Rules-For-Quantumult-X、scripts、boxjs-doc、Rules、ND-AD、AdBlockByIOS、Scriptable（anker1209、dompling、gideonsenku）、Tampermonkey、GM_script、Profiles、enen、Script、server-chan、c1yy.github.io
@@ -68,6 +68,11 @@
 | [memory-curator（記憶整理）](https://github.com/Rick-newbit/memory-curator) ⭐31 · 手機＋電腦 | 給 AI 助手用的長期記憶整理 skill（純 Markdown，MIT）：每條記憶只寫「時間戳＋一句話事實」，按「下次在什麼場景會用到」分七大類（用戶／規矩／方法／信息／事項／決策／收藏），舊的被推翻只打「已過時」標記留著不刪，刪除一定要主人先點頭；附失效判斷邏輯參考檔。 | 活躍 |
 | [水仙提示詞庫](https://github.com/BaYue-SYJ/shuixian-prompts) ⭐595 · 手機＋電腦 | 中文 AI 繪畫提示詞庫，6,601 條、15 大類 79 細類，每條配效果圖，可搜尋、分類、一鍵複製；覆蓋 Midjourney、Stable Diffusion、Flux、ChatGPT、Gemini、即夢、可靈、豆包、海螺、文心一格；線上站免登入可逛，純靜態頁面、原始碼＋數據全部開源。署名使用授權，商用須先聯繫作者。 | 活躍 |
 | [Muse 實戰案例庫](https://github.com/jaxxchen003/muse-use-cases) ⭐188 · 手機＋電腦 | Meta 個人 AI 智能體 Muse 的真實高價值玩法合集，628 條案例、每天自動更新；分 7 類：省錢·賬單·索賠（101）、出行·旅行（68）、購物（74）、效率·自動化（213）、內容·創作（49）、開發·建站（64）、生意·維權（59）；每條附原帖連結與金額，核驗分原帖直鏈／聚合站交叉兩檔。Apache-2.0 開源，另有中英雙語線上預覽站。 | 活躍 |
+| [Canvas Design](https://github.com/anthropics/skills/tree/main/skills/canvas-design) ⭐202,930 · 電腦 | Anthropic 官方 Agent Skill：先寫一份設計理念（美學流派宣言），再把它表現成一頁 PNG／PDF 海報或藝術品；包浩斯、國潮、雜誌排版、極簡、手繪、拼貼都能按理念做，成品 90% 是視覺、文字極少。Apache-2.0 開源。anthropics/skills 倉庫裡的一個 skill（星標為母倉庫數）。 | 活躍 |
+| [Unslop](https://github.com/heydamir/unslop) ⭐24,456 · 電腦 | 專治廉價 AI 味的 Claude Code／Codex／Antigravity skill：先揪出紫色漸變、發光、emoji 標籤、喊叫式文案、間距不均這些「slop」，再按產品定方向，一輪一輪改成有個性的介面；儀表板、App、落地頁都能改，還能把改動過程剪成短片。CC BY 4.0，商用要署名。裝法 `claude plugin install unslop --marketplace heydamir/unslop`。 | 活躍 |
+| [Hallmark](https://github.com/nutlope/hallmark) ⭐63,833 · 電腦 | 拒絕長得像 AI 生成的設計 skill（Claude Code／Codex／Cursor／OpenCode）：50 套主題材質（紙張、字體、配色、組件、質感），先發三套主題挑，再按訪客要做的事排版面，最後用 sloplint 在真瀏覽器逐項檢查 AI 味；也能重設計舊頁面或只做審查。MIT 開源。裝法 `npx skills add nutlope/hallmark -g`。 | 活躍 |
+| [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⭐156,558 · 電腦 | AI 產品設計總監 skill：194 條推理規則、80 多種可搜尋 UI 風格、近 200 套配色、70 多種字體搭配，按行業與產品定位配設計體系；支援 Claude Code、Codex、Cursor 等多家 agent。MIT 開源。裝法 `npx ui-ux-pro-max-cli init --ai claude`。 | 活躍 |
+| [Emil Kowalski Skills](https://github.com/emilkowalski/skills) ⭐61,649 · 電腦 | 設計工程師 Emil Kowalski 的動效 skill 合集（animate、review-animations、choreograph、animation-performance 等 18 個）：專修動畫曲線、時長、屬性、手勢、效能這些小地方，讓介面動起來絲滑自然；另有 apple-design、learn-taste 等。MIT 開源。裝法 `npx skills@latest add emilkowalski/skills`。 | 活躍 |
 ## AI 程式與開發工具
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
@@ -130,6 +135,7 @@
 | [Typewolf](https://www.typewolf.com) · 手機＋電腦 | 專注字體選擇與搭配實例，每天一篇「今日網站」拆解字體、字號、字重與行距；另有字體排版課程與書單。免費瀏覽，課程付費。 | 久未更新 |
 | [Best Designs on X](https://bestdesignsonx.com) · 手機＋電腦 | 聚合 X 上設計師分享的最新界面與動效實驗，直接看一線獨立設計師的玩法。免費瀏覽。 | — |
 | [React Bits](https://github.com/DavidHDev/react-bits) ⭐53,097 · 電腦 | 開源動效組件庫（文字動畫、背景特效、交互反饋），線上調參預覽，複製原始碼或用 CLI 安裝，直接餵給 Agent 寫代碼。[官網](https://reactbits.dev)。MIT + Commons Clause 開源免費。 | 活躍 |
+| [Awesome Design MD](https://github.com/VoltAgent/awesome-design-md) ⭐130,105 · 電腦 | 84 份知名品牌設計系統的 DESIGN.md 合集（Apple、Linear、Stripe、Figma、Notion、Spotify、Tesla 等）：每份含配色、字體、組件、排版規則，複製一份放進專案、叫 agent 照著做，就能生出風格一致的介面；另附預覽頁。MIT 開源。 | 尚可 |
 ## 投資看盤
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
