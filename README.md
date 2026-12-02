@@ -9,7 +9,7 @@
 - [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV、小果影視、HGhub
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
 - [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill
-- [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca
+- [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca
 - [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
 - [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits、Awesome Design MD
@@ -85,11 +85,12 @@
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) ⭐47,644 · 電腦 | 開源一站式 AI 聊天機器人平台（Python），接 QQ、微信公眾號、Telegram、Slack、Discord、LINE 等即時通訊軟體；模型支援 OpenAI 相容、Gemini、DeepSeek、Ollama、ModelScope 等；帶 MCP、Skills、知識庫、人格設定、1000+ 外掛、WebUI。AGPL-3.0 開源。部署用 uv 一鍵裝或 Docker。 | 活躍 |
 | [MuseLink](https://github.com/Aenvo/MuseLink) ⭐378 · 電腦 | 讓 Muse 連上已授權的 Windows／Linux／macOS 電腦、讀寫檔案並在沙箱裡跑命令的桌面 App（Tauri 2 + Rust）；按資料夾授權、白名單、審批彈窗，預設不碰 `~/.ssh`、`~/.aws` 等敏感目錄；對外走 Tailscale Funnel 或 Cloudflare 命名隧道。MIT 開源。最新 v0.4.0（2026-11-30），macOS 通用版支援 Intel＋Apple Silicon、macOS 10.13+；沙箱命令執行目前僅支援 Windows。 | 活躍 |
 | [Agent-Reach](https://github.com/Panniantong/Agent-Reach) ⭐115,304 · 電腦 | 免費開源（MIT）的命令列工具，讓 Claude Code、Cursor 這類 Agent 一條命令打通 14 個平台：B站、YouTube、GitHub、V2EX、網頁搜尋免登入可用；小紅書、微博、雪球、Reddit、X、Instagram 需登入；B站／YouTube 字幕、小宇宙播客轉文字也能抓。 | 活躍 |
-| [Gemini API CLI](https://github.com/google-gemini/gemini-api-cli) ⭐4,184 · 電腦 | Google 官方實驗性命令行工具（Apache-2.0），單一 Go 二進位，讓 Codex、Claude Code、OpenClaw 這類有 shell 權限的 Agent 直接調 Gemini API：生成文字、分析檔案、生圖、生音訊、生影片、托管 Agent 後台跑長任務；支援 `--dry-run` 先預覽請求不花額度、JSON／TOON 結構化輸出。macOS／Linux／Windows 都能裝，Intel Mac 也行。最新 v0.5.0（2026-11-20）。 | 活躍 |
+| [Gemini API CLI](https://github.com/google-gemini/gemini-api-cli) ⭐4,750 · 電腦 | Google 官方實驗性命令行工具（Apache-2.0），單一 Go 二進位，讓 Codex、Claude Code、OpenClaw 這類有 shell 權限的 Agent 直接調 Gemini API：生成文字、分析檔案、生圖、生音訊、生影片、托管 Agent 後台跑長任務；支援 `--dry-run` 先預覽請求不花額度、JSON／TOON 結構化輸出。macOS／Linux／Windows 都能裝，Intel Mac 也行。最新 v0.5.1。 | 活躍 |
 | [叠号](https://github.com/ldjx7/multi-agent-account-manager) ⭐359 · 手機＋電腦 | 跨平台（macOS／Windows／Android／iOS）AI 助手多帳號隔離與快速切換工具（Tauri 2 + Rust）；Muse、Hark 各帳號獨立會話、獨立 Cookie，一鍵切換並同步剩餘額度；多帳號群聊協作（並行討論、評審流、A2A 接力），可拉 Muse、Hark、外部 API／本地 CLI 工具同群協作；局域網掃碼 AES-256-GCM 端到端加密同步。Apache-2.0 開源。最新 v0.2.0（2026-11-26）。 | 活躍 |
 | [nanoMuse](https://github.com/nano-muse/nanoMuse) ⭐3,746 · 手機＋電腦 | 開源個人 AI 助手（Kotlin，GPL-3.0）：一個有名字、有形象的助手，幫你做事、關掉 App 也繼續跑、記得你，做不可逆的事之前先問你；Android、iPhone、Windows、macOS、Linux、瀏覽器都能用。 | 活躍 |
 | [deer-flow](https://github.com/Linmaksim/deer-flow) ⭐1 · 電腦 | 開源長時程 SuperAgent：研究、寫程式、創作，沙箱、記憶、工具、子代理、訊息閘道一應俱全，能處理幾分鐘到幾小時的任務。自己的 fork。（MIT） | 活躍 |
 | [OpenMausBot](https://github.com/milind-soni/OpenMausBot) ⭐29,658 · 電腦 | 開源版 Grok Bot／Muse／Cue：聊天軟體，每個聯絡人都是真的 AI agent，底層跑自己電腦上的 Claude、Codex 或 Grok CLI，各有自己的模型、雲電腦與接的 App（Gmail、Slack、GitHub、Notion 等 500+），資料存本地、動手前先問你。Mac 有 Intel 版 .dmg、Windows 也有安裝包，介面已有完整繁體中文；需自備 CLI 登入與訂閱。最新 0.1.190。（TypeScript，Apache-2.0） | 活躍 |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) ⭐14,515 · 電腦 | 開源可自架的 AI 助手工作區（TypeScript，MIT）：手機 App 只是遙控端，伺服器要裝在 24 小時開著的電腦或雲主機上；能接 OpenAI、Claude、Gemini 或本地模型，接各種 agent 與 MCP 工具；Mac／Windows／網頁／iOS／Android／Slack／Teams 都能進同一個工作區。注意：程式本體 MIT，但內含的 CopilotKit Intelligence 另外授權，個人筆電免費本地授權，正式上 Kubernetes 要試用或付費授權。最新 v1.1.0。 | 活躍 |
 | [QySuperBot](https://github.com/qianyubtc/QySuperBot) ⭐7 · 電腦 | 芊羽超級機器人：聚合管理 Telegram、QQ、幣安聊天室，支援訊息同步、回覆與常規機器人功能。（TypeScript，MIT） | 活躍 |
 | [botdrop-android](https://github.com/zhixianio/botdrop-android) ⭐397 · 手機 | 在安卓手機上跑 AI 代理：不用終端、不用命令列，跟著引導設定就行。（Java，GPL-3.0） | 尚可 |
 | [Python 練習](https://github.com/Zy143L/python) ⭐383 · 電腦 | Python 練習。 | 停更 |
