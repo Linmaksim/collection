@@ -14,7 +14,7 @@
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
 - [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits、Awesome Design MD
 - [投資看盤](#投資看盤) — twradar、趨勢判斷工作台、everything-claude-trading、easy-stock
-- [辦公效率](#辦公效率) — Univer、Linkit、Perplexity、琦琦輸入法、sniplite、kiss-translator、github-chinese、FluentRead
+- [辦公效率](#辦公效率) — Univer、Linkit、Perplexity、琦琦輸入法、sniplite、kiss-translator、github-chinese、FluentRead、豆包語音輸入
 - [系統與網路](#系統與網路) — Pi-hole、Win11Debloat、WinRust、Windhawk、CF-Server-Monitor、Wireless-Device-Battery-Monitor、Awesome Android Root、karing、android-ad-cleaner、cleanyourtv、dailycheckin、qinglong、ios_rule_script、Perfect-Rules、FlClash、GeoIP2-CN、wechat-bridge、JDMemberCloseAccount、jd_yun、JD-Script、schedule-jd、jd_sign_bot、jd-code-assist、淘金幣（JavisPeng、zero205、自己）、TikTok-Unlock、Loon 配置、節點一鍵腳本、CleanMyPc、TelegramGroup、Shadowrocket、Shadowrocket-First、Quantumult_X、Script、QuantumultX（w37fhy、id77、Orz-3、songyangzz）、Adblock4limbo、Profiles4limbo、QuantumultX-Script、rules、Quantumult-X、Rules-For-Quantumult-X、scripts、boxjs-doc、Rules、ND-AD、AdBlockByIOS、Scriptable（anker1209、dompling、gideonsenku）、Tampermonkey、GM_script、Profiles、enen、Script、server-chan、c1yy.github.io
 
 ## 影音娛樂
@@ -157,6 +157,7 @@
 | [kiss-translator](https://github.com/fishjar/kiss-translator) ⭐13,555 · 電腦 | 簡約開源的雙語對照翻譯擴充功能與油猴腳本（JavaScript，GPL-3.0）。 | 活躍 |
 | [github-chinese](https://github.com/setube/github-chinese) ⭐1,092 · 電腦 | 把 GitHub 介面翻成簡體／繁體中文的瀏覽器擴充功能（TypeScript，MIT），另附下載加速、搜尋淨化等小功能（Chrome、Edge、Firefox、Safari）。 | 活躍 |
 | [FluentRead](https://github.com/FluentRead/FluentRead) ⭐11,212 · 電腦 | 開源瀏覽器雙語翻譯插件。（TypeScript，GPL-3.0） | 活躍 |
+| [豆包語音輸入](https://github.com/yc-2018/DoubaoVoiceIME) ⭐138 · 電腦 | 把豆包輸入法裡的語音轉文字單獨抽出來的 Windows 小工具：按住快捷鍵說話、鬆開自動輸入到游標處，不用切換輸入法；六種識別引擎可切換（豆包本地、豆包雲端、千問、微信輸入法、百度輸入法、訊飛，雲端不用登入）；另有選中文字原地排版、糾錯、潤色。單檔約 15 MB 綠色免安裝，最新 v2.3.1。倉庫未附授權文件。 | 活躍 |
 ## 系統與網路
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
