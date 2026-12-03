@@ -8,7 +8,7 @@
 
 - [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV、小果影視、HGhub
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
-- [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill
+- [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill、GPT Image Skill、IP as Logo、歸藏材質插畫
 - [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca
 - [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
@@ -75,6 +75,9 @@
 | [Emil Kowalski Skills](https://github.com/emilkowalski/skills) ⭐61,649 · 電腦 | 設計工程師 Emil Kowalski 的動效 skill 合集（animate、review-animations、choreograph、animation-performance 等 18 個）：專修動畫曲線、時長、屬性、手勢、效能這些小地方，讓介面動起來絲滑自然；另有 apple-design、learn-taste 等。MIT 開源。裝法 `npx skills@latest add emilkowalski/skills`。 | 活躍 |
 | [character-casting-studio-skill](https://github.com/dacnay816y62-hub/character-casting-studio-skill) ⭐163 · 電腦 | 按素材（臉型骨相、身份、妝發、服裝）捏原創寫實人物的 Codex skill：廣告肖像、影視選角、三視圖；硬規則禁蠟像感、保留皮膚紋理與輕微不對稱，同一組人物必須明顯區分；另有即夢版。倉庫未附授權文件。 | 活躍 |
 | [universal-video-download-skill](https://github.com/free-dam-man/universal-video-download-skill) ⭐10 · 電腦 | 給帶終端的 AI 用的通用影片下載 skill：貼連結或分享文案就下載成校驗過的本地檔，抖音、快手、微博、B 站、微信視頻號、小紅書、YouTube、TikTok、X、Instagram、Facebook、Tubi；大陸短視頻先走 BugPk 免費聚合解析，失敗再回退。MIT 開源。2026-12-03 已在 VM 實測：法姥抖音影片 2560x1440 下載成功。 | 活躍 |
+| [GPT Image Skill](https://github.com/wuyoscar/GPT-Image2-Skill) ⭐6,253 · 電腦 | GPT Image 2/2.5/2.6 提示詞庫＋生圖 skill＋CLI：171 個提示詞案例、31 個類別，海報、產品圖、文字排版、參考圖編輯、局部重繪都有；有中文 README。生圖本身要接 OpenAI API（付費），收的是提示詞庫當參考。內含 gpt-image、get-prompt-from-image 兩個 skill。MIT 開源。 | 活躍 |
+| [IP as Logo](https://github.com/s1dashu/ip-as-logo-skill) ⭐6,794 · 電腦 | 生成極簡可愛品牌吉祥物 Logo 的 agent skill：先提三個方向、再出六張候選圖，縮到 32×32 還認得出來；單一 SKILL.md。要出得好需 GPT Image 2／Nano Banana Pro 等付費頂級模型；先備著、以後做品牌／接案用。MIT 開源。 | 活躍 |
+| [歸藏材質插畫](https://github.com/op7418/guizang-material-illustration) ⭐1,284 · 電腦 | 把文章、筆記、圖表截圖做成帶中文標籤的 3D 材質解釋圖：概念拆解、流程機制、圖表美化；配 guizang-social-card-skill 用；中文 README。倉庫未附授權文件。 | 活躍 |
 ## AI 程式與開發工具
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
