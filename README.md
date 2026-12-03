@@ -6,7 +6,7 @@
 
 ## 目錄
 
-- [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV、小果影視、HGhub
+- [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV、小果影視、HGhub、MyDouyin
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
 - [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill、GPT Image Skill、IP as Logo、歸藏材質插畫
 - [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca
@@ -45,6 +45,7 @@
 | [CatTV](https://github.com/cx342662/CatTV) ⭐42 | TVBox 一脈的開源影音播放器（Kotlin，AGPL-3.0），基於 AVBox 二次開發；極簡 UI、沉浸式大屏體驗，自己加源、不內置內容，支援本地播放與點播、直播源。最新 v1.3.6（2026-11-27），[TV 版 APK 直下](https://github.com/cx342662/CatTV/releases/download/tv-arm32-v72/CatTV-TV-ARM32-v72.apk)（ARM32，X96X9 盒子能裝） | 活躍 |
 | [小果影視](https://github.com/Xanerix/guoapp) ⭐2,462 · 手機＋電腦 | Flutter 多端獨立影視 App（手機／平板／電腦／電視），改編自 fish2018 源碼；內建紅果站源，其他站源以模組安裝；發現／搜尋／播放（紅果彈幕）／追劇（每 30 分鐘查更新）／下載轉 mp4／多用戶／備份／代理。GPL-3.0 開源。最新 2.0.4+116（2026-11-27），[平板 arm64 APK 直下](https://github.com/Xanerix/guoapp/releases/download/app-v2.0.4-116/guoapp-2.0.4%2B116-arm64-v8a.apk)（34.1 MB）。開發階段，數據可能在更新時遺失；模組商店有「限制級」成人內容；作者聲明勿公開宣傳。 | 活躍 |
 | [HGhub](https://github.com/Minireel/HGhub) ⭐12,495 · 手機＋電腦 | 插件式通用視頻播放器（Rust＋Tauri 2＋React），不內置內容源、沒有官方源列表，需自行導入 JS 插件；支援 HLS、多來源搜索、本地片庫、直播、信息流。Windows／Android／macOS／iOS／Linux 全平台。最新 v0.0.6（2026-11-28），[APK 直下（arm64，盒子用這個）](https://github.com/Minireel/HGhub/releases/download/v0.0.6/HGhub_0.0.6_arm64.apk)。非商業授權（PolyForm Noncommercial）。 | 活躍 |
+| [MyDouyin](https://github.com/margbug01/MyDouyin) ⭐1,011 · 電腦 | 開源原生七合一影片桌面客戶端（Go + MyGo，Apache-2.0）：一個視窗整合抖音、紅果短劇、TikTok、B 站、YouTube、人人視頻、TVBox 影視七種模式，免 Electron、免安卓模擬器，系統原生硬解，支援登入、收藏、觀看歷史、彈幕評論。macOS 13+（Apple Silicon／Intel）、Windows 10/11 x64，另有實驗性 Linux、Android TV 版。最新 v0.2.75（2026-12-03）。非官方第三方客戶端，登入帳號有平台風控風險。 | 活躍 |
 ## 下載工具
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
