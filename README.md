@@ -9,7 +9,7 @@
 - [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV、小果影視、HGhub、MyDouyin、Hentai-Park
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
 - [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill、GPT Image Skill、IP as Logo、歸藏材質插畫
-- [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0
+- [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI
 - [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
 - [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits、Awesome Design MD
@@ -103,6 +103,7 @@
 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ⭐33,253 · 手機 | dsh-go：DeepSeek Harness 裝進口袋，手機本機運行，也能遙控電腦。平板上已升到 v1.4.0。（Dart，AGPL-3.0） | 活躍 |
 | [Orca](https://github.com/stablyai/orca) ⭐143,600 · 電腦 | 開源智能體開發環境（TypeScript，MIT）：一個訂閱帶一隊寫程式的 AI 智能體並行跑，各在獨立 git worktree，做完可並排比較、合併最好的一份；免費、無付費檔。macOS（Intel＋Apple Silicon）／Windows／Linux／iOS／Android。最新 v1.4.281（2026-11-28）。 | 2026-11-29 |
 | [Mem0](https://github.com/mem0ai/mem0) ⭐70,051 · 電腦 | AI Agent 的長期記憶層（Python／TypeScript，Apache-2.0）：讓 Agent 記住使用者的偏好、自動適應，適合客服機器人、AI 助手這類要長期記住人的東西；三種用法：pip install mem0ai 函式庫、docker compose 自架伺服器、雲端平台 app.mem0.ai；跑起來要一個 LLM 抽取記憶（預設 OpenAI gpt-5-mini，可換免費模型）；另有給 Claude Code、Cursor 用的 Agent Skills。最新 v1.0.0。 | 活躍 |
+| [小智AI](https://github.com/78/xiaozhi-esp32) ⭐34,207 · 電腦 | ESP32 AI 語音聊天機器人固件（蝦哥開源，MIT）：離線喚醒 ESP-SR、流式 ASR＋LLM＋TTS、WebSocket／MQTT+UDP、OPUS 編解碼；支持 ESP32-C3／S3／P4、70 多種硬件；基於 MCP 協議控制設備；固件默認接 xiaozhi.me 官方服務器，個人免費可用 Qwen 實時模型；也可自架服務器（xinnan-tech/xiaozhi-esp32-server）。最新 v2.6.0（2026-11-13）。 | 活躍 |
 ## 內容創作
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
