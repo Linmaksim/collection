@@ -8,7 +8,7 @@
 
 - [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV、小果影視、HGhub、MyDouyin、Hentai-Park
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
-- [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill、GPT Image Skill、IP as Logo、歸藏材質插畫、Muse Workbenches
+- [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill、GPT Image Skill、IP as Logo、歸藏材質插畫、Muse Workbenches、Matt Pocock Skills
 - [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI
 - [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
@@ -81,6 +81,7 @@
 | [IP as Logo](https://github.com/s1dashu/ip-as-logo-skill) ⭐6,794 · 電腦 | 生成極簡可愛品牌吉祥物 Logo 的 agent skill：先提三個方向、再出六張候選圖，縮到 32×32 還認得出來；單一 SKILL.md。要出得好需 GPT Image 2／Nano Banana Pro 等付費頂級模型；先備著、以後做品牌／接案用。MIT 開源。 | 活躍 |
 | [歸藏材質插畫](https://github.com/op7418/guizang-material-illustration) ⭐1,284 · 電腦 | 把文章、筆記、圖表截圖做成帶中文標籤的 3D 材質解釋圖：概念拆解、流程機制、圖表美化；配 guizang-social-card-skill 用；中文 README。倉庫未附授權文件。 | 活躍 |
 | [Muse Workbenches](https://github.com/chuchuevie/muse-workbenches) ⭐3 · 電腦 | 用 Muse 做的四個個人空間完整提示詞（中英雙版，複製就能復刻）：自媒體排期管理、Personal OS 任務管理器、投工作記錄 tracker、Threads 收藏夾與個人帖子管理。CC BY 4.0。 | 活躍 |
+| [Matt Pocock Skills](https://github.com/mattpocock/skills) ⭐339,360 · 電腦 | Matt Pocock 的工程向 Agent Skill 合集：開工前拷問需求的 grill-me、紅綠重構的 tdd、查 bug 的 diagnosing-bugs、寫規約的 to-spec、審代碼的 code-review 等，分工程／效率兩組；支援 Claude Code、Codex、Copilot、Gemini CLI，Muse 不在支援清單。MIT 開源。 | 活躍 |
 ## AI 程式與開發工具
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
