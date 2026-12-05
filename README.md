@@ -15,7 +15,7 @@
 - [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits、Awesome Design MD
 - [投資看盤](#投資看盤) — twradar、趨勢判斷工作台、everything-claude-trading、easy-stock
 - [辦公效率](#辦公效率) — Univer、Linkit、Perplexity、琦琦輸入法、千秋輸入法、Yahoo! KeyKey、sniplite、kiss-translator、github-chinese、FluentRead、豆包語音輸入、Tools3000
-- [系統與網路](#系統與網路) — Pi-hole、Win11Debloat、WinRust、Windhawk、CF-Server-Monitor、Wireless-Device-Battery-Monitor、Awesome Android Root、karing、android-ad-cleaner、cleanyourtv、dailycheckin、qinglong、ios_rule_script、Perfect-Rules、FlClash、GeoIP2-CN、wechat-bridge、JDMemberCloseAccount、jd_yun、JD-Script、schedule-jd、jd_sign_bot、jd-code-assist、淘金幣（JavisPeng、zero205、自己）、TikTok-Unlock、Loon 配置、節點一鍵腳本、CleanMyPc、TelegramGroup、Shadowrocket、Shadowrocket-First、Quantumult_X、Script、QuantumultX（w37fhy、id77、Orz-3、songyangzz）、Adblock4limbo、Profiles4limbo、QuantumultX-Script、rules、Quantumult-X、Rules-For-Quantumult-X、scripts、boxjs-doc、Rules、ND-AD、AdBlockByIOS、Scriptable（anker1209、dompling、gideonsenku）、Tampermonkey、GM_script、Profiles、enen、Script、server-chan、c1yy.github.io、RustNet
+- [系統與網路](#系統與網路) — Pi-hole、Win11Debloat、WinRust、Windhawk、CF-Server-Monitor、Wireless-Device-Battery-Monitor、Awesome Android Root、karing、android-ad-cleaner、cleanyourtv、dailycheckin、qinglong、ios_rule_script、Perfect-Rules、FlClash、GeoIP2-CN、wechat-bridge、wechat-ilink-muse-bridge、JDMemberCloseAccount、jd_yun、JD-Script、schedule-jd、jd_sign_bot、jd-code-assist、淘金幣（JavisPeng、zero205、自己）、TikTok-Unlock、Loon 配置、節點一鍵腳本、CleanMyPc、TelegramGroup、Shadowrocket、Shadowrocket-First、Quantumult_X、Script、QuantumultX（w37fhy、id77、Orz-3、songyangzz）、Adblock4limbo、Profiles4limbo、QuantumultX-Script、rules、Quantumult-X、Rules-For-Quantumult-X、scripts、boxjs-doc、Rules、ND-AD、AdBlockByIOS、Scriptable（anker1209、dompling、gideonsenku）、Tampermonkey、GM_script、Profiles、enen、Script、server-chan、c1yy.github.io、RustNet
 
 ## 影音娛樂
 | 名稱 | 簡介 | 更新 |
@@ -192,6 +192,7 @@
 | [FlClash](https://github.com/Vialibrex/FlClash) ⭐65,901 · 手機＋電腦 | 基於 ClashMeta 的多平台代理客戶端（Dart，GPL-3.0），簡單好用、開源無廣告。 | 活躍 |
 | [GeoIP2-CN](https://github.com/Hackl0us/GeoIP2-CN) ⭐7,464 · 電腦 | 小巧精悍、準確、實用的 GeoIP2 資料庫（Go，GPL-3.0）。 | 活躍 |
 | [wechat-bridge](https://github.com/Liu-zhongxian/wechat-bridge) ⭐68 · 電腦 | 微信官方 iLink 橋接：文本、圖片、影片、檔案雙向收發。我們現在用的就是它。（Python，MIT） | 尚可 |
+| [wechat-ilink-muse-bridge](https://github.com/gfydfhcf/wechat-ilink-muse-bridge) ⭐513 · 電腦 | 微信官方 iLink 橋接（Muse 分身專用）：掃碼登入，長輪詢秒級收消息；連發合併成一條回、主動推送、主人白名單、防重複發送、health 自檢、自動更新帶回滾。與現用 wechat-bridge 同協議、更偏生產級。發不出語音條，登入態壽命不確定。最新 v1.3.2（2026-11-10）。（Python，MIT） | 活躍 |
 | [JDMemberCloseAccount](https://github.com/yqchilde/JDMemberCloseAccount) ⭐1,199 · 電腦 | 用 Python＋Selenium 學操作瀏覽器的小例子，也是一種京東全自動退會方案。（Python，MIT） | 停更 |
 | [jd_yun](https://github.com/lukesyy/jd_yun) ⭐621 · 電腦 | 京東雲函數與青龍面板腳本。（JavaScript，MIT） | 停更 |
 | [JD-Script](https://github.com/curtinlv/JD-Script) ⭐1,116 · 電腦 | 京東腳本合集，僅供參考。（Python，MIT） | 尚可 |
