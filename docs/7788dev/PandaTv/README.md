@@ -1,0 +1,222 @@
+<div align="center">
+
+<img src="resources/app-icon.png" width="96" height="96" alt="Panda 应用图标" />
+
+# Panda
+
+**开源跨平台影音播放器框架 · 覆盖桌面端、移动端、平板端与电视端**
+
+桌面端、iPhone / iPad 与 Android 手机 / 平板共用一套现代 React 界面与多彩实时弹幕引擎，自动适配桌面、平板与手机三种交互形态；Android TV 提供原生遥控大屏体验，支持自定义 TVBox 路线、局域网扫码推送与多网盘账号挂载。收藏记录与观看进度均保存在本地设备。
+
+[![Release](https://img.shields.io/github/v/release/7788dev/PandaTv?style=flat-square&color=2ea44f&label=Release)](https://github.com/7788dev/PandaTv/releases/latest)
+[![License](https://img.shields.io/license/7788dev/PandaTv?style=flat-square&color=blue&label=License)](LICENSE)
+[![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android%20%7C%20iOS%20%26%20iPadOS%20%7C%20Android%20TV-1f6feb?style=flat-square)](#下载与安装)
+[![CI](https://img.shields.io/github/actions/workflow/status/7788dev/PandaTv/ci.yml?style=flat-square&label=CI)](https://github.com/7788dev/PandaTv/actions/workflows/ci.yml)
+
+[下载安装](#下载与安装) · [核心特性](#核心特性) · [界面预览](#界面预览) · [支持本项目](#支持本项目) · [从源码构建](#从源码构建) · [免责声明](#免责声明)
+
+</div>
+
+<br />
+
+![Panda 桌面端首页：顶部导航与全宽轮播剧照，下方展示横向浏览的内容推荐栏](docs/screenshots/windows-home.webp)
+
+---
+
+## 核心特性
+
+- **全平台统一架构**：桌面端（**Windows / macOS / Linux**）、手机与平板端（**iPhone / iPad iOS 15.0+、Android 手机与平板 API 24+**）共享同一套 React 界面、片库检索、27 源播放调度与 Canvas 2D 弹幕引擎，通过轻量原生外壳与本地环回代理运行，并按设备尺寸自动切换桌面、平板与手机三套响应式布局；**Android TV（API 22+）** 保留原生大屏焦点体验。
+- **手机与平板专属触控适配**：手机端自动启用底部四标签栏（首页 / 频道 / 我的 / 设置）、横向频道切换胶囊、紧凑双栏详情抬头、5 列选集网格与安全区适配；播放器支持单击呼出控制栏、双击左右快退/快进 10 秒与横屏全屏切换。iPad 与 Android 平板自动呈现宽屏顶部导航与多栏瀑布布局。
+- **全端多彩弹幕引擎**：桌面端、手机端与平板端均内置基于独立 Canvas 2D 渲染层的多源弹幕引擎；支持 **多彩 / 原色 / 纯白** 三种色彩模式、**自定义弹幕屏蔽词**（支持批量逗号添加与实时过滤计数），并支持开关、字号、不透明度、显示区域、滚动速度与弹幕源切换。
+- **Android TV 自定义路线与扫码推送**：电视端「线路」页支持导入自定义 TVBox 单仓 / 多仓路线，提供同局域网手机扫码推送（远程推送路线配置、网盘凭证与检索关键词）；支持主流网盘扫码登录，已登录凭证自动同步给内置蜘蛛运行时。
+- **高可用播放调度**：多线路并发探测与故障自动切源，内置 HLS 广告切片过滤、画质切换、片头片尾跳过以及二级频道超时重试与兜底机制；iPhone / iPad 优先使用系统原生 AVPlayer 硬解 HLS，Android 使用优化缓冲策略的 `hls.js`。
+- **应用内更新与纯本地持久化**：支持应用内版本检测与 Releases 跳转/下载校验；收藏列表、观看历史、搜索记录与个性化设置全部保存在本机私有存储，无云端账号强制绑定。
+
+---
+
+## 下载与安装
+
+前往 [GitHub Releases](https://github.com/7788dev/PandaTv/releases/latest) 的 **Assets** 区域下载对应设备安装包（各端独立维护，版本号统一在 [`versions.json`](versions.json) 中定义）：
+
+| 目标平台 | 安装包命名格式 | 安装说明 |
+| :--- | :--- | :--- |
+| **Windows x64** | `Panda-<版本>-Setup.exe` | 双击运行安装向导，按提示完成安装。 |
+| **macOS (Apple Silicon)** | `Panda-<版本>-mac-arm64.dmg` | 打开 DMG 拖入「应用程序」；若遇未签名拦截，在终端执行 `xattr -cr /Applications/Panda.app`。 |
+| **macOS (Intel)** | `Panda-<版本>-mac-x64.dmg` | 同上，适用于 Intel 芯片 Mac。 |
+| **Linux x64 (通用)** | `Panda-<版本>-linux-x86_64.AppImage` | 执行 `chmod +x` 赋予可执行权限后直接运行。 |
+| **Linux x64 (Debian / Ubuntu)** | `Panda-<版本>-linux-amd64.deb` | 执行 `sudo apt install ./Panda-<版本>-linux-amd64.deb` 或通过图形包管理器安装。 |
+| **Android 手机 / 平板 7.0+ (API 24+)** | `Panda-Android-<版本>.apk` | 直接在手机或平板上安装，自动适配全面屏安全区与横竖屏切换。 |
+| **iPhone & iPad (iOS / iPadOS 15.0+)** | `Panda-iOS-<版本>-unsigned.ipa` | 通用真机未签名安装包（同时支持 iPhone 与 iPad，兼容 iOS 15.0–18.x 及更新系统），需自签或通过 AltStore / SideStore / TrollStore 侧载安装。 |
+| **Android TV 5.1+ (API 22+)** | `Panda-TV-<版本>.apk` | 传输至电视或机顶盒，使用文件管理器或 `adb install` 安装。 |
+
+> [!TIP]
+> - **完整性校验**：发布页同步提供 `SHA256SUMS.txt` 校验文件，下载后可核对每个安装包的 SHA-256 摘要。
+> - **应用内更新**：在 **设置 → 关于 → 检查更新** 中可直接拉取新版；Windows 自动退出并启动覆盖安装，Linux AppImage 支持原地替换重启，`.deb` / `.dmg` 与 Android TV 在校验完成后直接调起系统安装流程，手机与平板端可一键直达最新 Release 下载页。
+> - **开发预览版**：可从最新通过的 [CI 构建记录](https://github.com/7788dev/PandaTv/actions/workflows/ci.yml) 的 **Artifacts** 下载各端测试构建。
+
+---
+
+## 界面预览
+
+> 点击任意预览图可查看高清原图。
+
+### 桌面端（Windows / macOS / Linux）
+
+按下 `Ctrl + K`（macOS 为 `Cmd + K`）可随时呼出全局搜索框，支持按片名及拼音首字母快速联想；详情页汇总作品简介、演职员与分集导航；播放界面内置多彩实时弹幕、屏蔽词过滤与多线路切换。
+
+| 全局搜索与首字母联想 | 作品详情与分集选择 |
+| :---: | :---: |
+| [![桌面端搜索面板：按关键词或拼音首字母快速匹配作品列表](docs/screenshots/windows-search.webp)](docs/screenshots/windows-search.webp) | [![桌面端详情页：展示海报、简介、分集选择网格与演职人员列表](docs/screenshots/windows-detail.webp)](docs/screenshots/windows-detail.webp) |
+
+| 多彩实时弹幕与屏蔽词设置 | 播放偏好与应用内远程更新 |
+| :---: | :---: |
+| [![桌面端播放器：画面上方展示多彩滚动弹幕，右下角展开弹幕设置面板，支持色彩模式、屏蔽词过滤与多源切换](docs/screenshots/windows-danmu.webp)](docs/screenshots/windows-danmu.webp) | [![桌面端设置页：提供自动跳过片头片尾、默认开启弹幕及应用内检查更新入口](docs/screenshots/windows-settings.webp)](docs/screenshots/windows-settings.webp) |
+
+### 手机端（iPhone / Android 手机）
+
+复用统一 React 界面并深度适配小屏单手操作：顶部全宽搜索栏支持拼音首字母联想，底部四标签栏快速切换，频道页提供横向多维筛选与 3 列海报网格，详情页采用紧凑封面抬头与 5 列触控选集网格。
+
+| 首页推荐与底部导航 | 频道筛选与 3 列海报网格 | 作品详情与 5 列选集网格 |
+| :---: | :---: | :---: |
+| [![手机端首页：顶部全宽搜索栏、全宽剧照推荐、横向频道胶囊、海报行与底部四标签导航](docs/screenshots/mobile-home.webp)](docs/screenshots/mobile-home.webp) | [![手机端频道页：横向频道胶囊、类型地区年份筛选与 3 列海报网格](docs/screenshots/mobile-channel.webp)](docs/screenshots/mobile-channel.webp) | [![手机端详情页：紧凑双栏封面抬头、全宽播放与收藏按钮、简介以及 5 列选集网格](docs/screenshots/mobile-detail.webp)](docs/screenshots/mobile-detail.webp) |
+
+### 平板端（iPad / Android 平板）
+
+与桌面端共享同一套界面与多彩弹幕引擎，横竖屏自适应顶部导航、多列海报推荐、排行榜与多列分集视图，完整适配全面屏安全区与触控交互。
+
+| 横屏首页 | 竖屏详情 |
+| :---: | :---: |
+| [![iPad 横屏首页：顶部频道导航、搜索栏、全宽剧照轮播与横向海报推荐栏](docs/screenshots/ipad-home.webp)](docs/screenshots/ipad-home.webp) | [![iPad 竖屏详情页：海报抬头、播放与收藏入口、简介、9 列选集网格与演职人员列表](docs/screenshots/ipad-detail.webp)](docs/screenshots/ipad-detail.webp) |
+
+### Android TV
+
+专为大屏与遥控器 D-Pad 导航打造，焦点移动清晰直观。顶部导航内置「线路」入口，支持配置自定义 TVBox 单仓 / 多仓接口、手机同局域网扫码推送以及网盘账号挂载。
+
+| 频道浏览（含顶部「线路」入口） | 自定义 TVBox 路线与局域网扫码推送 |
+| :---: | :---: |
+| [![电视端频道页：横向海报行布局与绿色焦点边框，顶部导航栏提供线路配置入口](docs/screenshots/tv-movies.webp)](docs/screenshots/tv-movies.webp) | [![电视端播放线路配置页：左侧管理内置与自定义路线仓库，右侧展示同 Wi-Fi 手机扫码推送二维码](docs/screenshots/tv-routes.webp)](docs/screenshots/tv-routes.webp) |
+
+| 大屏播放控制栏 |
+| :---: |
+| [![电视端播放控制界面：包含进度条、播放暂停、下一集、选集与倍速切换](docs/screenshots/tv-player.webp)](docs/screenshots/tv-player.webp) |
+
+---
+
+## 支持本项目
+
+PandaTv 的日常功能迭代、跨平台适配与问题排查，依托 **[AgentRouter](https://agentrouter.org/register?aff=7Oga)** 公益站提供的 AI 算力持续维护。
+
+**[AgentRouter](https://agentrouter.org/register?aff=7Oga)** 是一家**纯免费的大模型 API 公益站，全站无任何充值与付费入口**，面向开发者零门槛开放：
+
+- **纯免费零套路**：平台不设任何充值入口，无隐藏付费门槛
+- **持续免费额度**：注册即领 `$50` 体验额度，每日签到再送 `$25` 额度
+- **主流前沿模型**：支持免费使用 GPT、Claude 等主流顶尖模型
+
+> 立即体验：**[前往 AgentRouter 免费注册领取额度 →](https://agentrouter.org/register?aff=7Oga)**
+
+通过上方入口注册无需任何费用，您可零成本获取稳定的大模型 API 额度，同时也能为 PandaTv 补充持续开发与维护所需的公益算力。衷心感谢每一位使用、反馈、Star 与支持本项目的朋友！
+
+---
+
+## 从源码构建
+
+### 桌面端（Windows / macOS / Linux）
+
+环境要求：**Node.js 24+** 与 **npm**。
+
+```bash
+# 安装锁定依赖
+npm ci
+
+# 启动开发模式
+npm run dev
+
+# 类型检查、单元测试与生产构建
+npm run typecheck && npm test && npm run build
+```
+
+按平台打包安装包（不触发远端发布）：
+
+```bash
+npm run dist:win -- --publish never    # Windows x64 (.exe)
+npm run dist:mac -- --publish never    # macOS arm64 + x64 (.dmg)
+npm run dist:linux -- --publish never  # Linux x64 (.AppImage + .deb)
+```
+
+### Android 手机 / 平板（API 24+）
+
+环境要求：**Node.js 24+**、**JDK 21**、**Android SDK Platform 37** 与 **Build Tools 37.0.0**。
+
+```powershell
+# 1. 构建共享移动端前端包并复制到 Android assets
+npm run build:mobile
+Remove-Item -Recurse -Force android\app\src\main\assets\web -ErrorAction SilentlyContinue
+New-Item -ItemType Directory -Force android\app\src\main\assets\web | Out-Null
+Copy-Item -Recurse -Force dist-mobile\* android\app\src\main\assets\web\
+
+# 2. 运行单测、兼容性 lint 与 APK 构建
+cd android
+.\gradlew.bat testDebugUnitTest lintRelease assembleRelease
+```
+
+### iPhone & iPad 通用 IPA（iOS / iPadOS 15.0+）
+
+环境要求：**macOS**、**Xcode 16+**、**XcodeGen** 与 **Node.js 24+**。
+
+```bash
+# 1. 构建共享移动端前端包并复制到 iOS 资源目录
+npm run build:mobile
+rm -rf ios/App/WebBundle && cp -R dist-mobile ios/App/WebBundle
+
+# 2. 生成 Xcode 工程并打包未签名通用 arm64 IPA
+xcodegen generate --spec ios/project.yml
+bash ios/ci/package.sh release/ios
+```
+
+### Android TV（API 22+）
+
+环境要求：**JDK 21**、**Android SDK Platform 37** 与 **Build Tools 37.0.0**。
+
+```powershell
+cd tv
+.\gradlew.bat testDebugUnitTest lintRelease assembleDebug
+```
+
+生成的调试包位于 `tv/app/build/outputs/apk/debug/app-debug.apk`。
+
+### 项目结构与验证
+
+| 模块 | 目录与验证方式 |
+| :--- | :--- |
+| **共享界面与弹幕** | [React 页面、响应式样式与 Canvas 弹幕引擎](src/renderer/)，桌面端经由 [Preload 桥接](src/preload/index.ts) 通信，移动端与平板端经由 [移动端运行时](src/mobile/) 与本地代理通信。 |
+| **共享数据与播放核心** | [主进程与跨端共享服务](src/main/) 与 [共享纯逻辑](src/shared/) 负责片库规范化、弹幕聚合、用户状态、片源探测与 HLS 广告过滤。使用 `npm test` 与 `npm run check:rules` 验证。 |
+| **Android 手机 / 平板壳** | [Kotlin 轻量 WebView + 本地代理外壳](android/app/src/main/java/app/panda/mobile/)，承载 `npm run build:mobile` 产物，提供防盗链代理、Brotli 弹幕解压、安全区注入与全屏控制。 |
+| **iPhone & iPad 通用壳** | [Swift 轻量 WKWebView + NWListener 本地代理外壳](ios/App/)，承载 `npm run build:mobile` 产物，支持 iOS / iPadOS 15.0+（`UIDeviceFamily = [1, 2]`），包含 `PandaTests` 单元测试。 |
+| **Android TV 客户端** | [Kotlin 原生客户端](tv/app/src/main/java/app/panda/tv/) 基于原生 Views、Leanback、Media3 与 TVBox 蜘蛛运行时。在 `tv/` 目录运行 `.\gradlew.bat testDebugUnitTest lintRelease assembleRelease`。 |
+| **跨端共享规则** | 修改 [规则校准参数](resources/rule-calibration.json) 或 [共享规则](src/shared/rules/) 后，需执行 `node scripts/export-tv-vectors.mjs` 同步测试向量并运行两端测试。 |
+
+构建签名与自动化发布流程请参阅 [发布说明](docs/ci-release.md)，历次版本验证记录见 [交付报告](docs/delivery-report.md)。
+
+---
+
+## 免责声明
+
+> [!IMPORTANT]
+> **请在使用或二次开发本项目前仔细阅读以下声明。下载、编译或运行本软件即视为您已充分理解并同意全部条款。**
+
+1. **纯开源播放器框架定位**：本项目由作者独立开源开发，本质上仅为一款**跨平台影音播放器应用框架（播放器外壳与界面交互工程）**，专注于多端界面渲染、解码调度、弹幕引擎与本地记录管理等客户端技术实现。
+2. **第三方接口来源声明**：项目中涉及、对接或默认配置的全部第三方数据接口、检索服务、弹幕接口及播放线路，**均收集整理自互联网公开资源，与本项目作者无任何从属、合作、授权、维护或利益关系**。接口的可用性、内容合法性与后续变更均由对应第三方服务方自行承担责任。
+3. **不托管任何媒体内容**：本项目及作者**不搭建、不运维任何视频或资源服务器**，不存储、不缓存、不上传、不分发任何受版权保护的影视文件、海报素材或流媒体数据。
+4. **合规使用与版权处理**：本项目仅面向开发者与技术爱好者用于编程学习、跨平台客户端架构研究及个人技术交流，**严禁将本项目用于任何商业用途、盈利性分发或违反所在国家/地区法律法规的场景**。如任何版权方或权利人认为本项目引用的公开接口涉及权益争议，请通过 [GitHub Issues](https://github.com/7788dev/PandaTv/issues) 提供书面说明，项目维护者将在核实后第一时间移除相关接口引用。
+
+---
+
+## 开源协议
+
+- 原创代码采用 [MIT 许可证](LICENSE) 开源发布。
+- 第三方依赖组件及复用代码的许可声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+## 友情链接
+
+- [AgentRouter](https://agentrouter.org/register?aff=7Oga)
+- [LINUX DO](https://linux.do/)
