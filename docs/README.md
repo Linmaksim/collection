@@ -1,9 +1,9 @@
 # 收藏倉庫說明文件備份（docs/）
 
-這是從 GitHub 收藏的 152 個條目裡備份的說明文件（主要是各倉庫的 README 原文，未改動；其中 140 份於 2026-11-29 備份，水仙提示詞庫、小果影視、Muse 實戰案例庫於 2026-11-30 新增）。
+這是從 GitHub 收藏的 152 個條目裡備份的說明文件（主要是各倉庫的 README 原文，未改動；其中 140 份於 2026-11-29 備份，水仙提示詞庫、小果影視、Muse 實戰案例庫於 2026-11-30 新增，IndexTTS 於 2026-12-05 新增）。
 備份目的：有些原倉庫會被作者刪掉或封鎖，先存一份在我們自己的倉庫裡。
 
-- 成功備份：143 個倉庫
+- 成功備份：145 個倉庫
 - 未備份：8 個官網連結（沒有 GitHub 倉庫）、1 個 AvPlay（原倉庫已被 GitHub 封鎖，取不到）
 - 每份文件的來源連結與授權以原倉庫為準；檔案內容為備份當天的原文，之後原倉庫若有更新，這裡不會自動同步。
 - 目錄結構：`docs/<作者>/<倉庫>/README.md`
@@ -95,6 +95,7 @@
 - [BackgroundMattingV2](https://github.com/PeterL1n/BackgroundMattingV2) — 備份：[docs/PeterL1n/BackgroundMattingV2/README.md](./PeterL1n/BackgroundMattingV2/README.md)
 - [voice-skill](https://github.com/getlago/inside-lago-voice-skill) — 備份：[docs/getlago/inside-lago-voice-skill/README.md](./getlago/inside-lago-voice-skill/README.md)
 - [AutoClip](https://github.com/zhouxiaoka/autoclip) — 備份：[docs/zhouxiaoka/autoclip/README.md](./zhouxiaoka/autoclip/README.md)
+- [IndexTTS](https://github.com/index-tts/index-tts) — 備份：[docs/index-tts/index-tts/README.md](./index-tts/index-tts/README.md)
 
 ## 自媒體發布
 
