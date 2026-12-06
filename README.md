@@ -14,7 +14,7 @@
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
 - [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits、Awesome Design MD
 - [投資看盤](#投資看盤) — twradar、趨勢判斷工作台、everything-claude-trading、easy-stock
-- [辦公效率](#辦公效率) — Univer、Linkit、Perplexity、琦琦輸入法、千秋輸入法、Yahoo! KeyKey、sniplite、kiss-translator、github-chinese、FluentRead、豆包語音輸入、Tools3000
+- [辦公效率](#辦公效率) — Univer、Linkit、Perplexity、琦琦輸入法、千秋輸入法、善解輸入法、Yahoo! KeyKey、sniplite、kiss-translator、github-chinese、FluentRead、豆包語音輸入、Tools3000
 - [系統與網路](#系統與網路) — Pi-hole、Win11Debloat、WinRust、Windhawk、CF-Server-Monitor、Wireless-Device-Battery-Monitor、Awesome Android Root、karing、android-ad-cleaner、cleanyourtv、dailycheckin、qinglong、ios_rule_script、Perfect-Rules、FlClash、GeoIP2-CN、wechat-bridge、wechat-ilink-muse-bridge、JDMemberCloseAccount、jd_yun、JD-Script、schedule-jd、jd_sign_bot、jd-code-assist、淘金幣（JavisPeng、zero205、自己）、TikTok-Unlock、Loon 配置、節點一鍵腳本、CleanMyPc、TelegramGroup、Shadowrocket、Shadowrocket-First、Quantumult_X、Script、QuantumultX（w37fhy、id77、Orz-3、songyangzz）、Adblock4limbo、Profiles4limbo、QuantumultX-Script、rules、Quantumult-X、Rules-For-Quantumult-X、scripts、boxjs-doc、Rules、ND-AD、AdBlockByIOS、Scriptable（anker1209、dompling、gideonsenku）、Tampermonkey、GM_script、Profiles、enen、Script、server-chan、c1yy.github.io、RustNet
 
 ## 影音娛樂
@@ -170,6 +170,7 @@
 | [Perplexity](https://perplexity.ai) · 手機＋電腦 | AI 搜尋引擎，問啥都給答案加來源；免費基礎搜尋基本無限、每次回答附來源，每天 3 次 Pro 搜尋、每月 1 次 Research。已接進出稿核實流程（查資料、核實熱度、找來源）。網頁版，現在就能用。 | — |
 | [琦琦輸入法](https://github.com/polobread/KeyKey) ⭐64 · 手機＋電腦 | Yahoo! KeyKey 開源碼的現代化分支（不是 Yahoo 官方產品），延續微軟「ㄅ半」與 Yahoo KeyKey 的手感；好打注音整句組字（預設）與傳統注音逐字選字（ㄅ半模式）兩種，支援注音、倉頡、簡易。Windows 10 以上 x64／x86（原生 TSF）、macOS、iOS、Android、Linux、FreeBSD 六平台。開源免費、無廣告、無追蹤。最新桌面正式版 1.5.1、原始碼 1.5.2（2026-11-20），[Releases 下載](https://github.com/polobread/KeyKey/releases) | 活躍 |
 | [千秋輸入法](https://github.com/chiakich/ChiaKey) ⭐89 · 電腦 | Yahoo! KeyKey 開源碼的現代分支（不是 Yahoo 官方產品），保留 KeyKey 熟悉的組字手感與候選窗，4.7 億字台灣文本重建詞庫與 bigram 語言模型；macOS（Apple Silicon＋Intel，最低 10.13）與 Windows 10／11，注音、倉頡、簡易。BSD-3-Clause 開源免費、無廣告、無追蹤。最新版 v1.2.8（2026-10-27），Windows 版仍為預覽版、安裝檔尚未簽章。 | 活躍 |
+| [善解輸入法](https://github.com/Nanako0129/BopoMola) ⭐110 · 電腦 | 以「選對同音字」為第一優先的開源注音輸入法：每按一鍵在本機整句解碼，停頓時以小模型重排前 8 名；內建台灣詞庫與主題詞包，支援注音整句組字與中英混打。macOS 26 以上（Apple Silicon）與 Windows 10 22H2／Windows 11（x64、ARM64），解碼與選字記憶全在本機、除檢查更新外不連網。最新版 v1.0.0（2026-12-05）。Apache-2.0。 | 活躍 |
 | [Yahoo! KeyKey](https://github.com/YahooArchive/KeyKey) ⭐344 · 電腦 | Yahoo! 奇摩輸入法官方開源碼（2013-01-15 停止開發、最終版 1.1.2535，倉庫已封存）；好打注音整句組字與傳統注音逐字選字（ㄅ半模式）、倉頡，Mac＋Windows。BSD-3-Clause。千秋與琦琦都是從這份開源碼接續的分支。 | 停更 |
 | [sniplite](https://github.com/MrTangLuyao/sniplite) ⭐430 · 電腦 | Windows 截圖貼圖工具，有 Snipaste 的核心功能、更快更輕：F1 截圖（自動識別窗口與控制項、帶放大鏡）、標註（圈、箭頭、文字、序號、馬賽克）、F3 把圖片或文字釘在螢幕上、命令列呼叫；安裝包約 300KB，核心用組合語言＋C 寫，不依賴 C 運行庫。MIT 開源，免費。Windows 10／11。 | 活躍 |
 | [kiss-translator](https://github.com/fishjar/kiss-translator) ⭐13,555 · 電腦 | 簡約開源的雙語對照翻譯擴充功能與油猴腳本（JavaScript，GPL-3.0）。 | 活躍 |
