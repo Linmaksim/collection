@@ -10,7 +10,7 @@
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
 - [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill、GPT Image Skill、IP as Logo、歸藏材質插畫、Muse Workbenches、Matt Pocock Skills、Qwen21 NSFW 姿勢出圖 Skill
 - [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI、MCP SuperAssistant G、Pinky、OpenCLI
-- [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip、IndexTTS
+- [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip、IndexTTS、Fish Audio
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
 - [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits、Awesome Design MD
 - [投資看盤](#投資看盤) — twradar、趨勢判斷工作台、everything-claude-trading、easy-stock
@@ -129,6 +129,7 @@
 | [voice-skill](https://github.com/getlago/inside-lago-voice-skill) ⭐320 · 電腦 | 教 AI 寫得像你自己的框架：寫得像你，而不是寫得比你更好。 | 久未更新 |
 | [AutoClip](https://github.com/zhouxiaoka/autoclip) ⭐18,262 · 電腦 | 開源 AI 長視頻自動剪短視頻工具，貼連結一鍵出片，自動生成字幕、封面和發布文案，適配抖音、小紅書、TikTok、Reels、YouTube Shorts；本地剪輯渲染、可接 MCP 供 AI 代理調用；18,262 星、MIT | 2026-11-29 |
 | [IndexTTS](https://github.com/index-tts/index-tts) ⭐25,431 · 電腦 | 開源零樣本語音合成（bilibili IndexTeam）：一段參考音檔就能克隆聲音，說中文／英文／日文／西班牙文／阿拉伯文，可控情緒、語速、發音（拼音／音標／假名）；最新 IndexTTS-2.5（2026-08-10），0.8B 參數，bilibili Model Use License。需 NVIDIA GPU＋CUDA 12.8 以上的電腦跑，手機裝不了；模型經 HuggingFace／ModelScope 下載，有 WebUI。 | 尚可 |
+| [Fish Audio](https://github.com/fishaudio/fish-speech) ⭐34,039 · 手機＋電腦 | 開源 TTS（Fish Speech）：文字轉語音、語音克隆、多說話人、自然語言控制情緒語氣（耳語、笑聲、憤怒標籤），約 80 種語言；新旗艦 Drama 3（35B MoE）與 S2-Pro，本地跑需 NVIDIA GPU；官網 fish.audio 在線用，S3-PRO 預計免費到 2027-01-02。Fish Audio Community License。最新 v3.0.0-beta（2026-10-13，預發布） | 活躍 |
 ## 自媒體發布
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
