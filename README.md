@@ -9,7 +9,7 @@
 - [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV、小果影視、HGhub、MyDouyin、Hentai-Park、PandaTv
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
 - [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill、GPT Image Skill、IP as Logo、歸藏材質插畫、Muse Workbenches、Matt Pocock Skills、Qwen21 NSFW 姿勢出圖 Skill
-- [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI、MCP SuperAssistant G、Pinky、OpenCLI
+- [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI、MCP SuperAssistant G、Pinky、OpenCLI、Magnitude、LangBot
 - [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip、IndexTTS、Fish Audio
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
 - [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits、Awesome Design MD
@@ -111,6 +111,8 @@
 | [小智AI](https://github.com/78/xiaozhi-esp32) ⭐34,207 · 電腦 | ESP32 AI 語音聊天機器人固件（蝦哥開源，MIT）：離線喚醒 ESP-SR、流式 ASR＋LLM＋TTS、WebSocket／MQTT+UDP、OPUS 編解碼；支持 ESP32-C3／S3／P4、70 多種硬件；基於 MCP 協議控制設備；固件默認接 xiaozhi.me 官方服務器，個人免費可用 Qwen 實時模型；也可自架服務器（xinnan-tech/xiaozhi-esp32-server）。最新 v2.6.0（2026-11-13）。 | 活躍 |
 | [Pinky](https://github.com/DIYgod/pinky) ⭐3,146 · 手機＋電腦 | 讓 AI 透過 MCP 操作真機 iPhone／Android，人在回路裡把關：發送、付款、刪除要使用者點一下才放行，銀行和密碼類 App 預設對 AI 不可見；電腦當主機，iOS 27 手機上不用裝東西，也能手機自己跑。Apache-2.0 開源免費。最新 v2026.1206.7（2026-12-06）。 | 活躍 |
 | [OpenCLI](https://github.com/jackwener/OpenCLI) ⭐31,812 · 電腦 | 把任意網站變成命令行，讓 AI 用已登入的 Chrome 操作網頁：開網頁、點按鈕、填表單、抓內容、截圖；自帶 B 站、知乎、小紅書、X 等站的現成命令，也能自己寫新站適配器；裝法是 OpenCLIApp 或 npm（Node.js 20+）加 Chrome 擴充。Apache-2.0 開源。最新 v2.0.3（2026-11-07）。 | 活躍 |
+| [Magnitude](https://github.com/magnitudedev/magnitude) ⭐10,585 · 電腦 | 開源本地大模型推理引擎（TypeScript＋Rust，Apache-2.0）：把模型分攤到 GPU、記憶體、SSD 上跑，讓普通電腦也能跑大模型；跑 Hugging Face 的 GGUF 模型，一鍵接 Pi、OpenCode、Codex、Claude Code 等 agent，走 OpenAI 相容接口；免費、私有，模型下好就離線跑。macOS（Apple Silicon／Intel）／Windows／Linux，另有 CLI 與 Docker。最新 v0.3.19。 | 活躍 |
+| [LangBot](https://github.com/langbot-app/LangBot) ⭐19,872 · 電腦 | 開源生產級多平台 AI 聊天機器人平台（Python，Apache-2.0）：一套程式碼接 QQ、微信、企業微信、飛書、釘釘、Discord、Telegram、Slack、LINE、KOOK 等即時通訊軟體；模型支援 OpenAI、Claude、DeepSeek、Gemini、Ollama、ModelScope 等，帶 RAG 知識庫、工作流、數百個外掛、MCP、網頁管理面板；也有免部署的 LangBot Cloud（免費檔 1 個機器人、3 條流水線，登入送模型額度）。最新 v4.12.0（2026-12-04）。 | 活躍 |
 ## 內容創作
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
