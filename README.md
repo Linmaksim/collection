@@ -9,7 +9,7 @@
 - [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV、小果影視、HGhub、MyDouyin、Hentai-Park、PandaTv
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
 - [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill、GPT Image Skill、IP as Logo、歸藏材質插畫、Muse Workbenches、Matt Pocock Skills、Qwen21 NSFW 姿勢出圖 Skill
-- [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI、MCP SuperAssistant G、Pinky、OpenCLI、Magnitude、LangBot
+- [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI、MCP SuperAssistant G、Pinky、OpenCLI、Magnitude、LangBot、Playwright MCP
 - [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip、IndexTTS、Fish Audio
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
 - [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits、Awesome Design MD
@@ -113,6 +113,7 @@
 | [OpenCLI](https://github.com/jackwener/OpenCLI) ⭐31,812 · 電腦 | 把任意網站變成命令行，讓 AI 用已登入的 Chrome 操作網頁：開網頁、點按鈕、填表單、抓內容、截圖；自帶 B 站、知乎、小紅書、X 等站的現成命令，也能自己寫新站適配器；裝法是 OpenCLIApp 或 npm（Node.js 20+）加 Chrome 擴充。Apache-2.0 開源。最新 v2.0.3（2026-11-07）。 | 活躍 |
 | [Magnitude](https://github.com/magnitudedev/magnitude) ⭐10,585 · 電腦 | 開源本地大模型推理引擎（TypeScript＋Rust，Apache-2.0）：把模型分攤到 GPU、記憶體、SSD 上跑，讓普通電腦也能跑大模型；跑 Hugging Face 的 GGUF 模型，一鍵接 Pi、OpenCode、Codex、Claude Code 等 agent，走 OpenAI 相容接口；免費、私有，模型下好就離線跑。macOS（Apple Silicon／Intel）／Windows／Linux，另有 CLI 與 Docker。最新 v0.3.19。 | 活躍 |
 | [LangBot](https://github.com/langbot-app/LangBot) ⭐19,872 · 電腦 | 開源生產級多平台 AI 聊天機器人平台（Python，Apache-2.0）：一套程式碼接 QQ、微信、企業微信、飛書、釘釘、Discord、Telegram、Slack、LINE、KOOK 等即時通訊軟體；模型支援 OpenAI、Claude、DeepSeek、Gemini、Ollama、ModelScope 等，帶 RAG 知識庫、工作流、數百個外掛、MCP、網頁管理面板；也有免部署的 LangBot Cloud（免費檔 1 個機器人、3 條流水線，登入送模型額度）。最新 v4.12.0（2026-12-04）。 | 活躍 |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) ⭐40,782 · 電腦 | 微軟官方 MCP 伺服器（TypeScript，Apache-2.0）：讓 AI 用 Playwright 操作瀏覽器，讀網頁無障礙快照定位、不靠截屏猜按鈕，可點按鈕、填表單、抓動態網頁；無頭模式跑在伺服器上。需 Node.js 20+，接 VS Code、Cursor、Claude Desktop 等 MCP 客戶端。只收不裝。 | 活躍 |
 ## 內容創作
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
