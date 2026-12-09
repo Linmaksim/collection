@@ -13,7 +13,7 @@
 - [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip、IndexTTS、Fish Audio
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
 - [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits、Awesome Design MD
-- [投資看盤](#投資看盤) — twradar、趨勢判斷工作台、everything-claude-trading、easy-stock
+- [投資看盤](#投資看盤) — twradar、趨勢判斷工作台、everything-claude-trading、easy-stock、awesome-claude-trading
 - [辦公效率](#辦公效率) — Univer、Linkit、Perplexity、琦琦輸入法、千秋輸入法、善解輸入法、Yahoo! KeyKey、sniplite、kiss-translator、github-chinese、FluentRead、豆包語音輸入、Tools3000
 - [系統與網路](#系統與網路) — Pi-hole、Win11Debloat、WinRust、Windhawk、CF-Server-Monitor、Wireless-Device-Battery-Monitor、Awesome Android Root、karing、android-ad-cleaner、cleanyourtv、dailycheckin、qinglong、ios_rule_script、Perfect-Rules、FlClash、GeoIP2-CN、wechat-bridge、wechat-ilink-muse-bridge、JDMemberCloseAccount、jd_yun、JD-Script、schedule-jd、jd_sign_bot、jd-code-assist、淘金幣（JavisPeng、zero205、自己）、TikTok-Unlock、Loon 配置、節點一鍵腳本、CleanMyPc、TelegramGroup、Shadowrocket、Shadowrocket-First、Quantumult_X、Script、QuantumultX（w37fhy、id77、Orz-3、songyangzz）、Adblock4limbo、Profiles4limbo、QuantumultX-Script、rules、Quantumult-X、Rules-For-Quantumult-X、scripts、boxjs-doc、Rules、ND-AD、AdBlockByIOS、Scriptable（anker1209、dompling、gideonsenku）、Tampermonkey、GM_script、Profiles、enen、Script、server-chan、c1yy.github.io、RustNet、SublinkPro
 
@@ -165,6 +165,7 @@
 | [twradar](https://github.com/auxotsgh86/twradar) ⭐2 · 電腦 | 台股盤後籌碼自動爬取（證交所、櫃買中心官方資料：收盤行情、三大法人、融資融券），存 SQLite，依「右側加碼」規則產生 🟢 加碼／🟡 觀察／🔴 不宜加碼訊號，附 Web API、網頁 UI、可列印 PDF 報表；另有回溯分析與模型追蹤、集保股權分散表、注意股／處置股標示。純 Python 標準函式庫，不需資料庫伺服器。MIT 開源，免費。macOS／Linux／Docker。 | 活躍 |
 | [趨勢判斷工作台](https://github.com/nhovongoc0-max/trend-workbench) ⭐263 · 手機＋電腦 | DeFi狙擊手做的本地趨勢判斷工作台（TypeScript），搜標的、選周期，在 K 線上看纏論中樞、方向、入場區間、止損和兩檔止盈；多周期 1 小時／4 小時／日線同看，方向成績單走夠 12 根 K 線再核對；支援美股、港股、A股、加密貨幣、大宗商品、國內期貨、股指期貨、加密永續。Apache-2.0 開源免費。Windows／macOS，[免費網頁版](https://www.hash-123.com/)（點行情看盤 → 趨勢判斷工作台）。 | 活躍 |
 | [everything-claude-trading](https://github.com/brainbytes-dev/everything-claude-trading) ⭐386 · 電腦 | Claude Code 交易／量化插件，18 個 agent＋82 個 skill＋20 個命令，把 Claude Code 變成量化交易副手：策略設計、回測、風控、期權定價、加密分析。MIT 開源。 | 久未更新 |
+| [awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) ⭐2,389 · 電腦 | 用 Claude 學量化交易的免費開源課程＋工具包：7 階段學習地圖＋30 天計劃，44 個策略（都有出處論文）、13 個可跑的 Python 回測、100 條 Claude 提示詞，另有風控／凱利／倉位管理與加密鏈上量化；附簡體中文版 README。代碼 MIT、文字 CC BY 4.0（GitHub 授權欄顯示 Other，商用前再核）。 | 活躍 |
 | [easy-stock](https://github.com/jundizhou/easy-stock) ⭐2,080 · 電腦 | A 股 AI 投研（Go）。 | 活躍 |
 ## 辦公效率
 | 名稱 | 簡介 | 更新 |
