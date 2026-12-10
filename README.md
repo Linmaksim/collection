@@ -14,7 +14,7 @@
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
 - [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits、Awesome Design MD
 - [投資看盤](#投資看盤) — twradar、趨勢判斷工作台、everything-claude-trading、easy-stock、awesome-claude-trading
-- [辦公效率](#辦公效率) — Univer、Linkit、Perplexity、琦琦輸入法、千秋輸入法、善解輸入法、Yahoo! KeyKey、sniplite、kiss-translator、github-chinese、FluentRead、豆包語音輸入、Tools3000
+- [辦公效率](#辦公效率) — Univer、Linkit、Perplexity、琦琦輸入法、千秋輸入法、善解輸入法、Yahoo! KeyKey、sniplite、kiss-translator、github-chinese、FluentRead、豆包語音輸入、Tools3000、MinerU
 - [系統與網路](#系統與網路) — Pi-hole、Win11Debloat、WinRust、Windhawk、CF-Server-Monitor、Wireless-Device-Battery-Monitor、Awesome Android Root、karing、android-ad-cleaner、cleanyourtv、dailycheckin、qinglong、ios_rule_script、Perfect-Rules、FlClash、GeoIP2-CN、wechat-bridge、wechat-ilink-muse-bridge、JDMemberCloseAccount、jd_yun、JD-Script、schedule-jd、jd_sign_bot、jd-code-assist、淘金幣（JavisPeng、zero205、自己）、TikTok-Unlock、Loon 配置、節點一鍵腳本、CleanMyPc、TelegramGroup、Shadowrocket、Shadowrocket-First、Quantumult_X、Script、QuantumultX（w37fhy、id77、Orz-3、songyangzz）、Adblock4limbo、Profiles4limbo、QuantumultX-Script、rules、Quantumult-X、Rules-For-Quantumult-X、scripts、boxjs-doc、Rules、ND-AD、AdBlockByIOS、Scriptable（anker1209、dompling、gideonsenku）、Tampermonkey、GM_script、Profiles、enen、Script、server-chan、c1yy.github.io、RustNet、SublinkPro、IP Info 免費網頁代理
 
 ## 影音娛樂
@@ -187,6 +187,7 @@
 | [FluentRead](https://github.com/FluentRead/FluentRead) ⭐11,212 · 電腦 | 開源瀏覽器雙語翻譯插件。（TypeScript，GPL-3.0） | 活躍 |
 | [豆包語音輸入](https://github.com/yc-2018/DoubaoVoiceIME) ⭐138 · 電腦 | 把豆包輸入法裡的語音轉文字單獨抽出來的 Windows 小工具：按住快捷鍵說話、鬆開自動輸入到游標處，不用切換輸入法；六種識別引擎可切換（豆包本地、豆包雲端、千問、微信輸入法、百度輸入法、訊飛，雲端不用登入）；另有選中文字原地排版、糾錯、潤色。單檔約 15 MB 綠色免安裝，最新 v2.3.1。倉庫未附授權文件。 | 活躍 |
 | [Tools3000](https://github.com/yuan278501381/Tools3000) ⭐429 · 電腦 | C++20／Rust 原生 28 合一 Windows 效率套件，待機約 7.6MB、零 Electron：NTFS 秒搜、截圖貼圖、8 語離線 OCR、划詞翻譯、剪貼板歷史、文字快捷輸入、視窗布局、錄屏自動放大、空格鍵預覽、滑鼠手勢，另附 MCP 伺服器；功能可獨立開關。GPL-3.0 開源免費。Windows 10／11 x64。最新 v1.6.15（2026-12-04），[安裝包直下](https://github.com/yuan278501381/Tools3000/releases/latest) | 活躍 |
+| [MinerU](https://github.com/opendatalab/MinerU) ⭐85,031 · 電腦 | 把 PDF、Office 文件、圖片轉成 Markdown／JSON 的文件解析工具（Python）：版式分析＋OCR，表格、公式都保留，掃描件也能轉；flash／basic／standard／advanced 四檔，CPU 能跑、GPU 更快，另有線上免費試用。授權未標明。最新 4.4 版。只收不裝——日常 EVO 公告照片還是走我們自己的透視校正＋美白流程，MinerU 是「要文字時」的備選。 | 活躍 |
 ## 系統與網路
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
