@@ -8,7 +8,7 @@
 
 - [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV、小果影視、HGhub、MyDouyin、Hentai-Park、PandaTv
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
-- [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill、GPT Image Skill、IP as Logo、歸藏材質插畫、Muse Workbenches、Matt Pocock Skills、Qwen21 NSFW 姿勢出圖 Skill
+- [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill、GPT Image Skill、IP as Logo、歸藏材質插畫、Muse Workbenches、Matt Pocock Skills、Qwen21 NSFW 姿勢出圖 Skill、Humanizer-zh
 - [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI、MCP SuperAssistant G、Pinky、OpenCLI、Magnitude、LangBot、Playwright MCP、Antigravity 2.0 中文語言包、Qwen4-35B-A3B-Uncensored-GGUF、OpenAB Switchboard、nodriver
 - [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip、IndexTTS、Fish Audio
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
@@ -84,6 +84,7 @@
 | [Muse Workbenches](https://github.com/chuchuevie/muse-workbenches) ⭐3 · 電腦 | 用 Muse 做的四個個人空間完整提示詞（中英雙版，複製就能復刻）：自媒體排期管理、Personal OS 任務管理器、投工作記錄 tracker、Threads 收藏夾與個人帖子管理。CC BY 4.0。 | 活躍 |
 | [Matt Pocock Skills](https://github.com/mattpocock/skills) ⭐339,360 · 電腦 | Matt Pocock 的工程向 Agent Skill 合集：開工前拷問需求的 grill-me、紅綠重構的 tdd、查 bug 的 diagnosing-bugs、寫規約的 to-spec、審代碼的 code-review 等，分工程／效率兩組；支援 Claude Code、Codex、Copilot、Gemini CLI，Muse 不在支援清單。MIT 開源。 | 活躍 |
 | [Qwen21 NSFW 姿勢出圖 Skill](https://github.com/Arekejoker/qwen21-nsfw-pose-skill) ⭐5,178 · 電腦 | Qwen-Image 2.1 本地 NSFW／姿勢出圖配方：作者級提示詞＋NSFW LoRA＋136 個 VNCCS 3D 姿勢＋288 組姿勢參考＋12 庫角色參考；要 ComfyUI＋Qwen 2.1 int8 底模，顯卡最低 12GB。成人向（18+）出圖 Skill，僅供成年人合法使用。Apache-2.0 開源。 | 活躍 |
+| [Humanizer-zh](https://github.com/op7418/Humanizer-zh) ⭐24,727 · 電腦 | Humanizer 的漢化版 Claude Code Skill（MIT）：中文文本潤色、去 AI 痕跡（空話、重複、模板化表達），保留事實與作者聲音；31 條檢查點分 A–F 六組。家裡已裝 humanizer-zh，只收不裝。 | 活躍 |
 ## AI 程式與開發工具
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
