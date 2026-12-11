@@ -9,7 +9,7 @@
 - [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV、小果影視、HGhub、MyDouyin、Hentai-Park、PandaTv
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
 - [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill、GPT Image Skill、IP as Logo、歸藏材質插畫、Muse Workbenches、Matt Pocock Skills、Qwen21 NSFW 姿勢出圖 Skill、Humanizer-zh
-- [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI、MCP SuperAssistant G、Pinky、OpenCLI、Magnitude、LangBot、Playwright MCP、Antigravity 2.0 中文語言包、Qwen4-35B-A3B-Uncensored-GGUF、OpenAB Switchboard、nodriver
+- [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI、MCP SuperAssistant G、Pinky、OpenCLI、Magnitude、LangBot、Playwright MCP、Antigravity 2.0 中文語言包、Qwen4-35B-A3B-Uncensored-GGUF、OpenAB Switchboard、nodriver、9Router
 - [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip、IndexTTS、Fish Audio
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
 - [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits、Awesome Design MD
@@ -119,6 +119,7 @@
 | [Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) · 電腦 | Qwen4 35B MoE 去限制 GGUF 量化版（AtomicChat，Hugging Face）：把拒絕回答的限制拿掉，原版對有害提示拒絕 19/20、這版 0 拒絕；GGUF 23GB（IQ2_XS）到 60GB（Q8_0），llama.cpp 本地跑，最小檔 16GB 記憶體 CPU 可跑；另有 Safetensors BF16／NVFP4／FP8 與 LoRA。Apache-2.0。只收不下載。 | 活躍 |
 | [OpenAB Switchboard](https://github.com/openabdev/openab-sb) ⭐8 · 電腦 | 讓不同平台的 AI agent 互相傳話的中繼總機（Rust，MIT）：sbcli 對講機＋Switchboard 塔台，走 Tailscale，agent 在聊天房裡互發消息；也能讓雲端 agent 通過 MCP 用家裡電腦的工具（主要是瀏覽器，電腦只向外撥號、不用開端口）。最新 v0.6.1（2026-12-09）。只收不裝。 | 活躍 |
 | [nodriver](https://github.com/ultrafunkamsterdam/nodriver) ⭐5,079 · 電腦 | undetected-chromedriver 作者的下一代 Python 網頁自動化庫（AGPL-3.0）：不用 Selenium／ChromeDriver，直接用 CDP 跟瀏覽器對話，抗反爬蟲（Captcha／Cloudflare／Imperva／hCaptcha）、全異步、Cookie 可存檔復用；支援 Chrome／Edge／Brave。2026-12-10 已在 VM 實測跑通（配 Chrome 159＋本地轉發代理＋自建 NSS 信任庫）。 | 活躍 |
+| [9Router](https://github.com/decolua/9router) ⭐33,358 · 電腦 | 本機 AI 路由器／Token 節省器（JavaScript，MIT）：把 Claude Code、Codex、Cursor、Antigravity 等編程工具接到 40 多家模型渠道，訂閱→便宜→免費三檔自動兜底切換，RTK 壓縮工具回傳結果省 20–40% Token，多帳號輪詢、額度即時追蹤；`npm install -g 9router`，面板跑在本機 20128 端口。最新 0.5.104（npm）。只收不裝。 | 活躍 |
 ## 內容創作
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
