@@ -6,7 +6,7 @@
 
 ## 目錄
 
-- [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV、小果影視、HGhub、MyDouyin、Hentai-Park、PandaTv
+- [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV、小果影視、HGhub、MyDouyin、Hentai-Park、PandaTv、Antunes
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
 - [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill、GPT Image Skill、IP as Logo、歸藏材質插畫、Muse Workbenches、Matt Pocock Skills、Qwen21 NSFW 姿勢出圖 Skill、Humanizer-zh
 - [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI、MCP SuperAssistant G、Pinky、OpenCLI、Magnitude、LangBot、Playwright MCP、Antigravity 2.0 中文語言包、Qwen4-35B-A3B-Uncensored-GGUF、OpenAB Switchboard、nodriver、9Router、Muse 指揮中心、Muse 帳號快速切換
@@ -48,6 +48,7 @@
 | [MyDouyin](https://github.com/margbug01/MyDouyin) ⭐1,011 · 電腦 | 開源原生七合一影片桌面客戶端（Go + MyGo，Apache-2.0）：一個視窗整合抖音、紅果短劇、TikTok、B 站、YouTube、人人視頻、TVBox 影視七種模式，免 Electron、免安卓模擬器，系統原生硬解，支援登入、收藏、觀看歷史、彈幕評論。macOS 13+（Apple Silicon／Intel）、Windows 10/11 x64，另有實驗性 Linux、Android TV 版。最新 v0.2.75（2026-12-03）。非官方第三方客戶端，登入帳號有平台風控風險。 | 活躍 |
 | [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) ⭐2,162 · 手機＋電腦 | 成人內容聚合客戶端（僅供成年人合法使用）：圖集、漫畫、視頻、音聲、小說、遊戲收在一處；跨站搜索、排行榜、圖片反搜、自動翻譯、訂閱追更、離線下載；應用鎖、無痕瀏覽、封面模糊、防截屏。Android／iOS，Web 版可自托管。AGPL-3.0。最新 v0.15.5（2026-11-29）。原倉庫 drdon1234/Hentai-Park 已轉至 twobirdsfly。 | 活躍 |
 | [PandaTv](https://github.com/7788dev/PandaTv) ⭐375 · 手機＋電腦 | 開源跨平台影音播放器（MIT）：Windows／macOS／Linux、Android 手機／平板／TV、iPhone／iPad，全端多彩即時彈幕；電視端支援自訂 TVBox 路線、區域網路掃碼推送、多網盤掛載；收藏與觀看進度存在本地。最新 v1.2.4（桌面／Android／iOS），TV 版 v1.2.1。 | 活躍 |
+| [Antunes](https://github.com/Anyu1014/Antunes) ⭐49 · 手機 | 聚合音樂客戶端，一處聽五家：網易雲音樂、QQ 音樂、酷狗音樂、汽水音樂、波點音樂收進同一個界面（iOS SwiftUI＋Android，LGPL-3.0），參考 Coda 的一挑五做法。逐字歌詞、無損音質、私人漫游、離線下載、LX Music 自定義音源腳本都有，界面可減到極簡也可加成音樂工作台。最新 3.9（2026-12-15 查）：iOS 17+ 需自簽名安裝（IPA），Android 10+ 直接裝 APK。與各音樂平台官方無關，登入各平台帳號使用。 | 活躍 |
 ## 下載工具
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
