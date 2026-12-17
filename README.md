@@ -9,8 +9,8 @@
 - [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV、小果影視、HGhub、MyDouyin、Hentai-Park、PandaTv、Antunes
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
 - [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill、GPT Image Skill、IP as Logo、歸藏材質插畫、Muse Workbenches、Matt Pocock Skills、Qwen21 NSFW 姿勢出圖 Skill、Humanizer-zh
-- [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI、MCP SuperAssistant G、Pinky、OpenCLI、Magnitude、LangBot、Playwright MCP、Antigravity 2.0 中文語言包、Qwen4-35B-A3B-Uncensored-GGUF、OpenAB Switchboard、nodriver、9Router、Muse 指揮中心、Muse 帳號快速切換
-- [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip、IndexTTS、Fish Audio
+- [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI、MCP SuperAssistant G、Pinky、OpenCLI、Magnitude、LangBot、Playwright MCP、Antigravity 2.0 中文語言包、Qwen4-35B-A3B-Uncensored-GGUF、OpenAB Switchboard、nodriver、9Router、Muse 指揮中心、Muse 帳號快速切換、DeskDive
+- [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip、IndexTTS、Fish Audio、hyperframes
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
 - [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits、Awesome Design MD
 - [投資看盤](#投資看盤) — twradar、趨勢判斷工作台、everything-claude-trading、easy-stock、awesome-claude-trading
@@ -123,6 +123,7 @@
 | [9Router](https://github.com/decolua/9router) ⭐33,358 · 電腦 | 本機 AI 路由器／Token 節省器（JavaScript，MIT）：把 Claude Code、Codex、Cursor、Antigravity 等編程工具接到 40 多家模型渠道，訂閱→便宜→免費三檔自動兜底切換，RTK 壓縮工具回傳結果省 20–40% Token，多帳號輪詢、額度即時追蹤；`npm install -g 9router`，面板跑在本機 20128 端口。最新 0.5.104（npm）。只收不裝。 | 活躍 |
 | [Muse 指揮中心](https://github.com/Siang-Pro/muse-command-center) ⭐1 · 電腦 | muse.ai 多帳號 Windows 桌面管理工具（SiangPro，非官方）：多帳號同時登入、狀態燈（忙碌／等核准／已完成）、統一待辦收件匣、一鍵派工給多個帳號、多帳號協作（分工／接力／討論，測試中）、桌面懸浮窗、全螢幕作戰牆；登入狀態各帳號隔離存本機，只連 muse.ai 與 api.github.com 查更新。免費使用但不開源，專有授權、禁止改版散布。最新 v1.0.0-beta.12（公開測試），[Releases 下載](https://github.com/Siang-Pro/muse-command-center/releases)。只收不裝，回去再裝看看。 | 活躍 |
 | [Muse 帳號快速切換](https://github.com/Siang-Pro/muse-account-switcher) ⭐0 · 電腦 | Chrome 擴展（SiangPro，非官方，JavaScript，MIT）：自動偵測保存 muse.ai 登入帳號、一鍵切換多個帳號、查看剩餘邀請人數與邀請碼，預設連 Meta／Facebook／Instagram 登入一起切，快捷鍵 Alt+Shift+M 輪換；資料只存本機 Chrome，不傳伺服器。注意匯出備份含登入 Cookie，等同憑證、勿外傳。最新 v1.0.0，[Releases 下載](https://github.com/Siang-Pro/muse-account-switcher/releases)，解壓後 Chrome 開發人員模式載入未封裝項目。只收不裝，下班自己裝。 | 活躍 |
+| [DeskDive](https://github.com/lymvista/DeskDive) ⭐2,113 · 電腦 | 約 17MB 的 Rust 桌面操控 agent（MIT／Apache-2.0）：說話或打字下指令，它截屏給模型看、模型決定點哪打什麼、本機執行滑鼠鍵盤；Windows／macOS／Linux，可接 DeepSeek、Gemini Live、本地 Ollama，本地跑畫面不出門、雲端跑截圖送模型商；動滑鼠鍵盤即暫停、連按兩次 Esc 停、危險點擊要本機確認。2026-12-15 新建倉很新，Windows 版未簽名會被 SmartScreen 攔。只收藏觀察未安裝。 | 活躍 |
 ## 內容創作
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
@@ -142,6 +143,7 @@
 | [AutoClip](https://github.com/zhouxiaoka/autoclip) ⭐18,262 · 電腦 | 開源 AI 長視頻自動剪短視頻工具，貼連結一鍵出片，自動生成字幕、封面和發布文案，適配抖音、小紅書、TikTok、Reels、YouTube Shorts；本地剪輯渲染、可接 MCP 供 AI 代理調用；18,262 星、MIT | 2026-11-29 |
 | [IndexTTS](https://github.com/index-tts/index-tts) ⭐25,431 · 電腦 | 開源零樣本語音合成（bilibili IndexTeam）：一段參考音檔就能克隆聲音，說中文／英文／日文／西班牙文／阿拉伯文，可控情緒、語速、發音（拼音／音標／假名）；最新 IndexTTS-2.5（2026-08-10），0.8B 參數，bilibili Model Use License。需 NVIDIA GPU＋CUDA 12.8 以上的電腦跑，手機裝不了；模型經 HuggingFace／ModelScope 下載，有 WebUI。 | 尚可 |
 | [Fish Audio](https://github.com/fishaudio/fish-speech) ⭐34,039 · 手機＋電腦 | 開源 TTS（Fish Speech）：文字轉語音、語音克隆、多說話人、自然語言控制情緒語氣（耳語、笑聲、憤怒標籤），約 80 種語言；新旗艦 Drama 3（35B MoE）與 S2-Pro，本地跑需 NVIDIA GPU；官網 fish.audio 在線用，S3-PRO 預計免費到 2027-01-02。Fish Audio Community License。最新 v3.0.0-beta（2026-10-13，預發布） | 活躍 |
+| [hyperframes](https://github.com/heygen-com/hyperframes) ⭐109,554 · 電腦 | HeyGen 開源 AI 影片工具（Apache-2.0）：把影片寫成 HTML 動畫再渲染成 MP4，改標題字幕就是改一行字不用重剪；適合口播動態字幕、圖文豎屏短片、數據圖表動畫、複刻別人影片改自己的。有網頁版 Studio 免費試（註冊送額度），本地命令行需 Node 22＋FFmpeg，Claude Code／Codex 可直接改。只收藏未安裝，做影片模板時再啟用。 | 活躍 |
 ## 自媒體發布
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
