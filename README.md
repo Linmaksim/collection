@@ -8,7 +8,7 @@
 
 - [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV、小果影視、HGhub、MyDouyin、Hentai-Park、PandaTv、Antunes
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
-- [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill、GPT Image Skill、IP as Logo、歸藏材質插畫、Muse Workbenches、Matt Pocock Skills、Qwen21 NSFW 姿勢出圖 Skill、Humanizer-zh
+- [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill、GPT Image Skill、IP as Logo、歸藏材質插畫、Muse Workbenches、Matt Pocock Skills、Qwen21 NSFW 姿勢出圖 Skill、Humanizer-zh、muse-video-prompt-skill、muse-video-prompts（apimodels）、muse-video-skill、universal-video-skills、Awesome-muse-video-prompts-and-skills
 - [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI、MCP SuperAssistant G、Pinky、OpenCLI、Magnitude、LangBot、Playwright MCP、Antigravity 2.0 中文語言包、Qwen4-35B-A3B-Uncensored-GGUF、OpenAB Switchboard、nodriver、9Router、Muse 指揮中心、Muse 帳號快速切換、DeskDive、Strata、apple-hid-agent、Freefall
 - [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip、IndexTTS、Fish Audio、hyperframes、image-replica
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
@@ -86,6 +86,11 @@
 | [Matt Pocock Skills](https://github.com/mattpocock/skills) ⭐339,360 · 電腦 | Matt Pocock 的工程向 Agent Skill 合集：開工前拷問需求的 grill-me、紅綠重構的 tdd、查 bug 的 diagnosing-bugs、寫規約的 to-spec、審代碼的 code-review 等，分工程／效率兩組；支援 Claude Code、Codex、Copilot、Gemini CLI，Muse 不在支援清單。MIT 開源。 | 活躍 |
 | [Qwen21 NSFW 姿勢出圖 Skill](https://github.com/Arekejoker/qwen21-nsfw-pose-skill) ⭐5,178 · 電腦 | Qwen-Image 2.1 本地 NSFW／姿勢出圖配方：作者級提示詞＋NSFW LoRA＋136 個 VNCCS 3D 姿勢＋288 組姿勢參考＋12 庫角色參考；要 ComfyUI＋Qwen 2.1 int8 底模，顯卡最低 12GB。成人向（18+）出圖 Skill，僅供成年人合法使用。Apache-2.0 開源。 | 活躍 |
 | [Humanizer-zh](https://github.com/op7418/Humanizer-zh) ⭐24,727 · 電腦 | Humanizer 的漢化版 Claude Code Skill（MIT）：中文文本潤色、去 AI 痕跡（空話、重複、模板化表達），保留事實與作者聲音；31 條檢查點分 A–F 六組。家裡已裝 humanizer-zh，只收不裝。 | 活躍 |
+| [muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill) ⭐932 · 電腦 | Muse 內置影片生成的提示詞工作流 skill：六段式提示詞模板→生成→多段拼接→抽幀驗證，主打長片不斷臉。我們已全裝 v2（custom-skills/muse-video-prompt-v2），收藏補登。 | 活躍 |
+| [muse-video-prompts（apimodels）](https://github.com/apimodels/muse-video-prompts) ⭐835 · 手機＋電腦 | 從 X 收集的 205 條 Muse Video 提示詞庫，每條標原作者並連回原帖，有可搜尋頁面、JSON 數據，apimodels.app 整理。只收藏未安裝，找提示詞靈感時查。 | 活躍 |
+| [muse-video-skill](https://github.com/LuoJiangYong/muse-video-skill) ⭐518 · 電腦 | 影片創作虛擬劇組引擎：創意→劇本／分鏡／美術／提示詞→模型調用指令，38 案例技法庫×六角色協作（導演／編劇／攝影／美術／特效／聲音）×全流程質量門，適配任何 AI Agent。只收藏未安裝。 | 活躍 |
+| [universal-video-skills](https://github.com/svenkatreddy/universal-video-skills) ⭐28 · 電腦 | 不綁廠商的 AI 影片製作 skills：提示詞手藝、電影化導演、分鏡、角色一致性、對白音訊、拼接、模型適配與 QA，支援 Muse／Claude／Grok／Gemini 等 Agent Skills 客戶端。只收藏未安裝。 | 活躍 |
+| [Awesome-muse-video-prompts-and-skills](https://github.com/imagineVid/Awesome-muse-video-prompts-and-skills) ⭐32 · 手機＋電腦 | 附出處的 Muse Video 提示詞庫：真實成片片段、時間一致性測試、運鏡工作流與多語言指南，每條連回原作者。只收藏未安裝。 | 活躍 |
 ## AI 程式與開發工具
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
