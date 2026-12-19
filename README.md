@@ -10,7 +10,7 @@
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
 - [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill、GPT Image Skill、IP as Logo、歸藏材質插畫、Muse Workbenches、Matt Pocock Skills、Qwen21 NSFW 姿勢出圖 Skill、Humanizer-zh
 - [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI、MCP SuperAssistant G、Pinky、OpenCLI、Magnitude、LangBot、Playwright MCP、Antigravity 2.0 中文語言包、Qwen4-35B-A3B-Uncensored-GGUF、OpenAB Switchboard、nodriver、9Router、Muse 指揮中心、Muse 帳號快速切換、DeskDive、Strata、apple-hid-agent、Freefall
-- [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip、IndexTTS、Fish Audio、hyperframes
+- [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip、IndexTTS、Fish Audio、hyperframes、image-replica
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
 - [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits、Awesome Design MD
 - [投資看盤](#投資看盤) — twradar、趨勢判斷工作台、everything-claude-trading、easy-stock、awesome-claude-trading
@@ -147,6 +147,7 @@
 | [IndexTTS](https://github.com/index-tts/index-tts) ⭐25,431 · 電腦 | 開源零樣本語音合成（bilibili IndexTeam）：一段參考音檔就能克隆聲音，說中文／英文／日文／西班牙文／阿拉伯文，可控情緒、語速、發音（拼音／音標／假名）；最新 IndexTTS-2.5（2026-08-10），0.8B 參數，bilibili Model Use License。需 NVIDIA GPU＋CUDA 12.8 以上的電腦跑，手機裝不了；模型經 HuggingFace／ModelScope 下載，有 WebUI。 | 尚可 |
 | [Fish Audio](https://github.com/fishaudio/fish-speech) ⭐34,039 · 手機＋電腦 | 開源 TTS（Fish Speech）：文字轉語音、語音克隆、多說話人、自然語言控制情緒語氣（耳語、笑聲、憤怒標籤），約 80 種語言；新旗艦 Drama 3（35B MoE）與 S2-Pro，本地跑需 NVIDIA GPU；官網 fish.audio 在線用，S3-PRO 預計免費到 2027-01-02。Fish Audio Community License。最新 v3.0.0-beta（2026-10-13，預發布） | 活躍 |
 | [hyperframes](https://github.com/heygen-com/hyperframes) ⭐109,554 · 電腦 | HeyGen 開源 AI 影片工具（Apache-2.0）：把影片寫成 HTML 動畫再渲染成 MP4，改標題字幕就是改一行字不用重剪；適合口播動態字幕、圖文豎屏短片、數據圖表動畫、複刻別人影片改自己的。有網頁版 Studio 免費試（註冊送額度），本地命令行需 Node 22＋FFmpeg，Claude Code／Codex 可直接改。只收藏未安裝，做影片模板時再啟用。 | 活躍 |
+| [image-replica](https://github.com/hconrad-web/image-replica) ⭐11 · 電腦 | 按風格復刻圖片的 skill：參考圖拆 13 類參數量化鎖定、生成時只換長相／衣服／物品三樣、生成後逐項複量驗收；analyze.py 本地光效分析（純本地讀圖、不連網）。2026-12-16 新建倉、無 LICENSE 僅自用；SKILL.md 802 行塞別人定版規矩，只收藏觀察未安裝，要裝需瘦身改寫成自己的口徑。 | 活躍 |
 ## 自媒體發布
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
