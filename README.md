@@ -12,7 +12,7 @@
 - [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI、MCP SuperAssistant G、Pinky、OpenCLI、Magnitude、LangBot、Playwright MCP、Antigravity 2.0 中文語言包、Qwen4-35B-A3B-Uncensored-GGUF、OpenAB Switchboard、nodriver、9Router、Muse 指揮中心、Muse 帳號快速切換、DeskDive、Strata、apple-hid-agent、Freefall、Muse-Glimmer-1.5-30B-Uncensored-GGUF、grok-bots-for-deepseek-harness
 - [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip、IndexTTS、Fish Audio、hyperframes、image-replica
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub、reddit-automation
-- [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits、Awesome Design MD
+- [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits、Awesome Design MD、Awesome Design Skills
 - [投資看盤](#投資看盤) — twradar、趨勢判斷工作台、everything-claude-trading、easy-stock、awesome-claude-trading
 - [辦公效率](#辦公效率) — Univer、Linkit、Perplexity、琦琦輸入法、千秋輸入法、善解輸入法、Yahoo! KeyKey、sniplite、kiss-translator、github-chinese、FluentRead、豆包語音輸入、Tools3000、MinerU
 - [系統與網路](#系統與網路) — Pi-hole、Win11Debloat、WinRust、Windhawk、CF-Server-Monitor、Wireless-Device-Battery-Monitor、Awesome Android Root、karing、android-ad-cleaner、cleanyourtv、dailycheckin、qinglong、ios_rule_script、Perfect-Rules、FlClash、GeoIP2-CN、wechat-bridge、wechat-ilink-muse-bridge、JDMemberCloseAccount、jd_yun、JD-Script、schedule-jd、jd_sign_bot、jd-code-assist、淘金幣（JavisPeng、zero205、自己）、TikTok-Unlock、Loon 配置、節點一鍵腳本、CleanMyPc、TelegramGroup、Shadowrocket、Shadowrocket-First、Quantumult_X、Script、QuantumultX（w37fhy、id77、Orz-3、songyangzz）、Adblock4limbo、Profiles4limbo、QuantumultX-Script、rules、Quantumult-X、Rules-For-Quantumult-X、scripts、boxjs-doc、Rules、ND-AD、AdBlockByIOS、Scriptable（anker1209、dompling、gideonsenku）、Tampermonkey、GM_script、Profiles、enen、Script、server-chan、c1yy.github.io、RustNet、SublinkPro、IP Info 免費網頁代理
@@ -181,6 +181,7 @@
 | [Best Designs on X](https://bestdesignsonx.com) · 手機＋電腦 | 聚合 X 上設計師分享的最新界面與動效實驗，直接看一線獨立設計師的玩法。免費瀏覽。 | — |
 | [React Bits](https://github.com/DavidHDev/react-bits) ⭐53,097 · 電腦 | 開源動效組件庫（文字動畫、背景特效、交互反饋），線上調參預覽，複製原始碼或用 CLI 安裝，直接餵給 Agent 寫代碼。[官網](https://reactbits.dev)。MIT + Commons Clause 開源免費。 | 活躍 |
 | [Awesome Design MD](https://github.com/VoltAgent/awesome-design-md) ⭐130,105 · 電腦 | 84 份知名品牌設計系統的 DESIGN.md 合集（Apple、Linear、Stripe、Figma、Notion、Spotify、Tesla 等）：每份含配色、字體、組件、排版規則，複製一份放進專案、叫 agent 照著做，就能生出風格一致的介面；另附預覽頁。MIT 開源。 | 尚可 |
+| [Awesome Design Skills](https://github.com/bergside/awesome-design-skills) ⭐4,110 · 電腦 | 67 套設計風格技能（玻璃擬態、極簡、霓虹、復古、Material、Shadcn 等）：每套 SKILL.md 給 AI 看（配色、字體、間距、組件規則、無障礙、品質門檻）＋DESIGN.md 給人看設計理念，typeui.sh 可預覽、一行命令拉進專案。MIT 開源。只收藏未安裝。 | 活躍 |
 ## 投資看盤
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
