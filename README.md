@@ -11,7 +11,7 @@
 - [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill、GPT Image Skill、IP as Logo、歸藏材質插畫、Muse Workbenches、Matt Pocock Skills、Qwen21 NSFW 姿勢出圖 Skill、Humanizer-zh、muse-video-prompt-skill、muse-video-prompts（apimodels）、muse-video-skill、universal-video-skills、Awesome-muse-video-prompts-and-skills
 - [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI、MCP SuperAssistant G、Pinky、OpenCLI、Magnitude、LangBot、Playwright MCP、Antigravity 2.0 中文語言包、Qwen4-35B-A3B-Uncensored-GGUF、OpenAB Switchboard、nodriver、9Router、Muse 指揮中心、Muse 帳號快速切換、DeskDive、Strata、apple-hid-agent、Freefall、Muse-Glimmer-1.5-30B-Uncensored-GGUF、grok-bots-for-deepseek-harness
 - [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip、IndexTTS、Fish Audio、hyperframes、image-replica
-- [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub
+- [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub、reddit-automation
 - [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits、Awesome Design MD
 - [投資看盤](#投資看盤) — twradar、趨勢判斷工作台、everything-claude-trading、easy-stock、awesome-claude-trading
 - [辦公效率](#辦公效率) — Univer、Linkit、Perplexity、琦琦輸入法、千秋輸入法、善解輸入法、Yahoo! KeyKey、sniplite、kiss-translator、github-chinese、FluentRead、豆包語音輸入、Tools3000、MinerU
@@ -161,6 +161,7 @@
 | [MatrixMedia](https://github.com/hanliang97/MatrixMedia) ⭐1,785 · 電腦 | 自媒體影片矩陣發布工具（Electron + CLI），一個影片一鍵批量發到 8 個平台：抖音、快手、百家號、B 站、頭條號、視頻號、小紅書、番茄視頻；支援 CLI、HTTP API、MCP Server、DSH 插件，AI 工具可直接調用發片。GPL-2.0 開源，免費。Windows／macOS。 | 活躍 |
 | [麥田](https://github.com/CzzzzzzJ/mdldm-maitian) ⭐2,327 · 電腦 | 自媒體影片多平台發布中控與數據監控（B站／抖音／小紅書／視頻號／YouTube／X／Instagram），Agent 寫文案、Chrome 插件填表定時發、每天採播放與粉絲數據、第 1/3/7 天同天比同天復盤、接自己的站點算轉化漏斗（播放→註冊→會員→收入）；飛書卡片通知＋數據大屏。MIT 開源，免費。需一台常開的電腦（Mac 或 Windows）＋Node.js ≥ 22.5＋Chrome，不存平台密碼；國內四家只填表不發，最後一下自己點。 | 活躍 |
 | [CreatorHub](https://github.com/3441293738/creatorhub) ⭐4,230 · 電腦 | 本地跑的多平台內容管理工作台（Python + FastAPI），一個 Web 面板管抖音、小紅書、快手、視頻號、TikTok、B 站、Instagram、X、Facebook：帳號矩陣、作品監控、關鍵字採集、素材下載、跨平台群發、私信匯總；帳號登入態、資料庫與媒體都存本地。Windows 有安裝包，macOS／Linux 走原始碼（Python 3.10+）。 | 活躍 |
+| [reddit-automation](https://github.com/flowkit-labs/skills) ⭐65 · 電腦 | Reddit 社區營銷 skill（doany.ai 團隊，MIT，2026-11-17 更新）：掃目標版塊找真需求帖（求推薦、痛點、競品提及）排名，再起草 2–3 句披露式回覆、人工審核後手動發；純文檔無腳本、不要帳號密碼、不自動發帖。只收藏觀察未安裝，等有產品出海推廣再啟用；裝時刪文末 doany.ai 付費代運營導流段。 | 尚可 |
 ## 設計參考
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
