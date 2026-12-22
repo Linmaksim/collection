@@ -9,9 +9,9 @@
 - [影音娛樂](#影音娛樂) — 紅果 TV、HGhubX、Jellyfin、NewPipe、AvPlay、短劇之家、紅果桌面端、BoxPlayer、MarcoMovie、IPTV、TVAPP、OrionTV、MoonTV、Dai-Hentai、ppcat_store、Cimoc、書源合集（shidahuilang、wpzwdz）、EhSyringe、OuonnkiTV、CatTV、小果影視、HGhub、MyDouyin、Hentai-Park、PandaTv、Antunes
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
 - [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill、GPT Image Skill、IP as Logo、歸藏材質插畫、Muse Workbenches、Matt Pocock Skills、Qwen21 NSFW 姿勢出圖 Skill、Humanizer-zh、muse-video-prompt-skill、muse-video-prompts（apimodels）、muse-video-skill、universal-video-skills、Awesome-muse-video-prompts-and-skills、visual-skills、OpenAI 官方12 Skills
-- [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI、MCP SuperAssistant G、Pinky、OpenCLI、Magnitude、LangBot、Playwright MCP、Antigravity 2.0 中文語言包、Qwen4-35B-A3B-Uncensored-GGUF、OpenAB Switchboard、nodriver、9Router、Muse 指揮中心、Muse 帳號快速切換、DeskDive、Strata、apple-hid-agent、Freefall、Muse-Glimmer-1.5-30B-Uncensored-GGUF、grok-bots-for-deepseek-harness
-- [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip、IndexTTS、Fish Audio、hyperframes、image-replica
-- [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub、reddit-automation
+- [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI、MCP SuperAssistant G、Pinky、OpenCLI、Magnitude、LangBot、Playwright MCP、Antigravity 2.0 中文語言包、Qwen4-35B-A3B-Uncensored-GGUF、OpenAB Switchboard、nodriver、9Router、Muse 指揮中心、Muse 帳號快速切換、DeskDive、Strata、apple-hid-agent、Freefall、Muse-Glimmer-1.5-30B-Uncensored-GGUF、grok-bots-for-deepseek-harness、LocalMCP
+- [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip、IndexTTS、Fish Audio、hyperframes、image-replica、ACE Music V1 Flash、Kandinsky ImageSR 2.0、Qwen 2511+Flux.2 Klein、Ideogram 4.6
+- [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub、reddit-automation、一鍵發
 - [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits、Awesome Design MD、Awesome Design Skills
 - [投資看盤](#投資看盤) — twradar、趨勢判斷工作台、everything-claude-trading、easy-stock、awesome-claude-trading
 - [辦公效率](#辦公效率) — Univer、Linkit、Perplexity、琦琦輸入法、千秋輸入法、善解輸入法、Yahoo! KeyKey、sniplite、kiss-translator、github-chinese、FluentRead、豆包語音輸入、Tools3000、MinerU
@@ -136,6 +136,7 @@
 | [Freefall](https://github.com/walidboulanouar/freefall) ⭐27,215 · 電腦 | macOS 本地語音／螢幕控制 agent（MIT）：OpenAI Skydive 的開源替代，按住說話、它看螢幕幫你點，模型可接 OpenAI／Anthropic／Gemini／OpenRouter 或本地 Ollama；2026-12-15 新建倉。Mac 版要 macOS 14＋Apple Silicon，2013 Intel Mac 跑不了（Windows／Linux 預覽版另有）；未簽名安裝包首次開啟被系統攔，螢幕整屏送模型有隱私／注入風險。只收藏觀察未安裝。 | 活躍 |
 | [Muse-Glimmer-1.5-30B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF) · 電腦 | Muse-Glimmer 1.5 30B 無審查本地大模型 GGUF 量化版（AtomicChat，Hugging Face）：去限制、問啥不拒答（來源帖說法）；Q4 約 16.94GB，門檻高——iPhone、2013 Intel Mac、Altare（4GB）都跑不動，台式機須先確認 RAM／顯卡才考慮。只收不下載、未安裝。來源：https://x.com/linbai489068/status/2134296192712597899 | 活躍 |
 | [grok-bots-for-deepseek-harness](https://github.com/brokep/grok-bots-for-deepseek-harness) ⭐53 · 電腦 | 90個 Grok Bot 市場模板轉成 DeepSeek Harness（dsh）插件包，按需挑幾個裝、不用 x.ai 帳號；社區搬運非官方，模板版權在原作者，只是搬玩法、不是真連 Grok。平板 DSH Go／DSH-Android 和 iPhone 都裝不了，要電腦 DSH Desktop 或雲端 dsh 引擎，dsh 引擎尚未拍板安裝。只收藏觀察、未安裝。 | 尚可 |
+| [LocalMCP](https://github.com/ssesweb/local-mcp) · 電腦 | 免費開源（Apache-2.0）：讓 ChatGPT／Gemini 網頁版連進電腦讀檔案、跑命令、控桌面。我們已有台式機／Mac 連接器、對大满無新增；連接網址帶密鑰等同鑰匙、權限大；電腦不常開故先收藏，哪天要讓 ChatGPT 整理台式機檔案再裝、只開指定資料夾。只收藏未安裝，2026-12-23 收錄。 | — |
 ## 內容創作
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
@@ -157,6 +158,10 @@
 | [Fish Audio](https://github.com/fishaudio/fish-speech) ⭐34,039 · 手機＋電腦 | 開源 TTS（Fish Speech）：文字轉語音、語音克隆、多說話人、自然語言控制情緒語氣（耳語、笑聲、憤怒標籤），約 80 種語言；新旗艦 Drama 3（35B MoE）與 S2-Pro，本地跑需 NVIDIA GPU；官網 fish.audio 在線用，S3-PRO 預計免費到 2027-01-02。Fish Audio Community License。最新 v3.0.0-beta（2026-10-13，預發布） | 活躍 |
 | [hyperframes](https://github.com/heygen-com/hyperframes) ⭐109,554 · 電腦 | HeyGen 開源 AI 影片工具（Apache-2.0）：把影片寫成 HTML 動畫再渲染成 MP4，改標題字幕就是改一行字不用重剪；適合口播動態字幕、圖文豎屏短片、數據圖表動畫、複刻別人影片改自己的。有網頁版 Studio 免費試（註冊送額度），本地命令行需 Node 22＋FFmpeg，Claude Code／Codex 可直接改。只收藏未安裝，做影片模板時再啟用。 | 活躍 |
 | [image-replica](https://github.com/hconrad-web/image-replica) ⭐11 · 電腦 | 按風格復刻圖片的 skill：參考圖拆 13 類參數量化鎖定、生成時只換長相／衣服／物品三樣、生成後逐項複量驗收；analyze.py 本地光效分析（純本地讀圖、不連網）。2026-12-16 新建倉、無 LICENSE 僅自用；SKILL.md 802 行塞別人定版規矩，只收藏觀察未安裝，要裝需瘦身改寫成自己的口徑。 | 活躍 |
+| [ACE Music V1 Flash](https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash) · 手機＋電腦 | Hugging Face 網頁工具：寫歌詞生整首歌（模型 26.7GB 在雲端跑）。免裝、免費額度每天 5 分鐘 GPU、手機容量 0，開網頁就能用。2026-12-22 收錄。 | — |
+| [Kandinsky ImageSR 2.0](https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo) · 手機＋電腦 | Hugging Face 網頁工具：老照片放大修復（模型 8.1GB 在雲端跑）。免裝、免費額度每天 5 分鐘 GPU、手機容量 0，開網頁就能用。2026-12-22 收錄。 | — |
+| [Qwen 2511+Flux.2 Klein](https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein) · 手機＋電腦 | Hugging Face 網頁工具：一句話改圖（模型 110GB 在雲端跑）。免裝、免費額度每天 5 分鐘 GPU、手機容量 0，開網頁就能用。2026-12-22 收錄。 | — |
+| [Ideogram 4.6](https://huggingface.co/spaces/ideogram-ai/ideogram-4.6) · 手機＋電腦 | Hugging Face 網頁工具：生圖、文字排版強（模型 38GB 在雲端跑）。免裝、免費額度每天 5 分鐘 GPU、手機容量 0，開網頁就能用。2026-12-22 收錄。 | — |
 ## 自媒體發布
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
@@ -164,6 +169,7 @@
 | [麥田](https://github.com/CzzzzzzJ/mdldm-maitian) ⭐2,327 · 電腦 | 自媒體影片多平台發布中控與數據監控（B站／抖音／小紅書／視頻號／YouTube／X／Instagram），Agent 寫文案、Chrome 插件填表定時發、每天採播放與粉絲數據、第 1/3/7 天同天比同天復盤、接自己的站點算轉化漏斗（播放→註冊→會員→收入）；飛書卡片通知＋數據大屏。MIT 開源，免費。需一台常開的電腦（Mac 或 Windows）＋Node.js ≥ 22.5＋Chrome，不存平台密碼；國內四家只填表不發，最後一下自己點。 | 活躍 |
 | [CreatorHub](https://github.com/3441293738/creatorhub) ⭐4,230 · 電腦 | 本地跑的多平台內容管理工作台（Python + FastAPI），一個 Web 面板管抖音、小紅書、快手、視頻號、TikTok、B 站、Instagram、X、Facebook：帳號矩陣、作品監控、關鍵字採集、素材下載、跨平台群發、私信匯總；帳號登入態、資料庫與媒體都存本地。Windows 有安裝包，macOS／Linux 走原始碼（Python 3.10+）。 | 活躍 |
 | [reddit-automation](https://github.com/flowkit-labs/skills) ⭐65 · 電腦 | Reddit 社區營銷 skill（doany.ai 團隊，MIT，2026-11-17 更新）：掃目標版塊找真需求帖（求推薦、痛點、競品提及）排名，再起草 2–3 句披露式回覆、人工審核後手動發；純文檔無腳本、不要帳號密碼、不自動發帖。只收藏觀察未安裝，等有產品出海推廣再啟用；裝時刪文末 doany.ai 付費代運營導流段。 | 尚可 |
+| [一鍵發](https://chromewebstore.google.com/detail/dmcejnbkknlkpcbaggoeiminccbpliaj) · 電腦 | Chrome 擴展：動態／圖文／文章／短影片一鍵填入多平台發布頁，公眾號、飛書、X 文章搬運，發布前長度標籤檢查，AI 本機協助發布；補今日頭條等手動平台。版本 0.1.100、7.36MB、約 2K 用戶、有內購（2026-12-22 商店頁實讀）。權限重（身分／財務／認證／通訊／網站內容）、不封號不限流說法未驗證、主力號不試、要電腦 Chrome。只收藏未安裝，2026-12-23 收錄。 | — |
 ## 設計參考
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
