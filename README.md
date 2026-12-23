@@ -29,7 +29,7 @@
 | [AvPlay](https://github.com/anonymousjav/AvPlayRelease) ⭐1,897 | 成人影片播放器（18+），日本／中文／歐美／動漫資源，在線觀看、內置播放器；Android／iOS（側載）／Windows／macOS 全平台。最新 v2.2.2（2026-11-13），[官網](https://javrocket.top/)、[APK 直下](https://dl.javrocket.top/v2.2.2/AvPlay-2.2.2.apk)、[IPA 直下](https://dl.javrocket.top/v2.2.2/AvPlay-2.2.2.ipa)。原倉庫已被 GitHub 封鎖，GitHub 連結打不開。 | 活躍 |
 | [短劇之家](https://github.com/jackherex/duanjuzhijia-down-tv) ⭐427 | 紅果短劇 TV 版播放器，電視盒子／智能電視用，遙控器操作，支援搜尋、收藏、選集，可與手機、電腦同步觀看進度。2026-11-26 仍更新。 | 活躍 |
 | [紅果桌面端](https://github.com/waligoraamodio288-rgb/hongguo-desktop-releases) ⭐6,533 | 紅果短劇電腦版，渠道有數獨立維護的免費第三方客戶端；Windows 10/11 x64 無需安卓模擬器，另有 Mac 雙架構和 Android TV 版。 | 活躍 |
-| [BoxPlayer](https://github.com/gaozhangmin/boxplayer) ⭐7,994 · 手機＋電腦 | 聚合網盤管理＋影視聚合（TypeScript，GPL-3.0），支援 Windows、Linux、iOS、macOS、tvOS、Android。 | 活躍 |
+| [BoxPlayer](https://github.com/gaozhangmin/boxplayer) ⭐8,305 · 手機＋電腦 | 聚合網盤（夸克／阿里／百度／Google Drive／OneDrive／Dropbox）＋SMB／WebDAV／AList＋Emby／Jellyfin／Plex 成私人媒體庫，海報牆免下載直播，音樂電子書，桌面 Tauri 版網盤 Agent（GPL-3.0）。iOS App Store、Android、Windows／Linux／macOS v6.0.0；有 Pro 版、免費範圍未實測。未安裝，建議 iPhone 裝連夸克試，不取代 TVBox。2026-12-23 更新。 | 活躍 |
 | [MarcoMovie](https://github.com/Pilipala9919/MarcoMovie) ⭐1,371 · 手機＋電腦 | 多端自適應播放器（Java，GPL-3.0），支援 Android 電視／手機／平板、Apple TV、HarmonyOS NEXT、iOS／iPadOS、Windows、macOS；只提供工具、不含影視資源。 | 活躍 |
 | [IPTV](https://github.com/Free-TV/IPTV) ⭐22,324 | 免費電視頻道 M3U 播放清單。 | 活躍 |
 | [TVAPP](https://github.com/youhunwl/TVAPP) ⭐29,641 | 收集全網 Android TV 電視盒子應用（JavaScript，Apache-2.0）：影視、直播、K 歌、工具、遊戲，整理優質 APK 資源，支援便捷下載與自動更新；另提供 TVBox／影視倉接口配置源。 | 活躍 |
