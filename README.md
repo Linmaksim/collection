@@ -10,7 +10,7 @@
 - [下載工具](#下載工具) — LibreGet、Cloudn、yt-dlp、video_vip
 - [AI 技能與提示詞](#ai-技能與提示詞) — anthropics/skills、obra/superpowers、wshobson/agents、jakubkrehel/skills、系統提示詞泄露合集、zh-tw-humanizer、speak-human-tw、agency-agents、prompts.chat、Nano Banana Pro 提示詞庫、memory-curator、水仙提示詞庫、Muse 實戰案例庫、Canvas Design、Unslop、Hallmark、UI/UX Pro Max、Emil Kowalski Skills、character-casting-studio-skill、universal-video-download-skill、GPT Image Skill、IP as Logo、歸藏材質插畫、Muse Workbenches、Matt Pocock Skills、Qwen21 NSFW 姿勢出圖 Skill、Humanizer-zh、muse-video-prompt-skill、muse-video-prompts（apimodels）、muse-video-skill、universal-video-skills、Awesome-muse-video-prompts-and-skills、visual-skills、OpenAI 官方12 Skills
 - [AI 程式與開發工具](#ai-程式與開發工具) — Cursor、Bolt.new、LocModel、ModelScope、DSH-Android、AstrBot、MuseLink、Agent-Reach、Gemini API CLI、叠号、nanoMuse、deer-flow、OpenMausBot、OpenBot、QySuperBot、botdrop-android、Python 練習、dsh-Go、Orca、Mem0、小智AI、MCP SuperAssistant G、Pinky、OpenCLI、Magnitude、LangBot、Playwright MCP、Antigravity 2.0 中文語言包、Qwen4-35B-A3B-Uncensored-GGUF、OpenAB Switchboard、nodriver、9Router、Muse 指揮中心、Muse 帳號快速切換、DeskDive、Strata、apple-hid-agent、Freefall、Muse-Glimmer-1.5-30B-Uncensored-GGUF、grok-bots-for-deepseek-harness、LocalMCP、Chrome DevTools MCP
-- [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip、IndexTTS、Fish Audio、hyperframes、image-replica、ACE Music V1 Flash、Kandinsky ImageSR 2.0、Qwen 2511+Flux.2 Klein、Ideogram 4.6
+- [內容創作](#內容創作) — MoneyPrinterTurbo、F5-TTS、VoiceStudio、Voicebox、SadTalker、Upscayl、Raphael、Clipdrop、Concat、Napkin、Marp、BackgroundMattingV2、voice-skill、AutoClip、IndexTTS、Fish Audio、hyperframes、image-replica、ACE Music V1 Flash、Kandinsky ImageSR 2.0、Qwen 2511+Flux.2 Klein、Ideogram 4.6、rea-video
 - [自媒體發布](#自媒體發布) — MatrixMedia、麥田、CreatorHub、reddit-automation、一鍵發
 - [設計參考](#設計參考) — 設計風格庫、Refero Styles、IconResource、mini、Mobbin、Lapa Ninja、Minimal Gallery、Dark Design、Design Spells、The Shape of AI、Recent Design、CTA Gallery、Typewolf、Best Designs on X、React Bits、Awesome Design MD、Awesome Design Skills、阿零10個前端元件庫、阿零8個動態圖標庫
 - [投資看盤](#投資看盤) — twradar、趨勢判斷工作台、everything-claude-trading、easy-stock、awesome-claude-trading
@@ -163,6 +163,7 @@
 | [Kandinsky ImageSR 2.0](https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo) · 手機＋電腦 | Hugging Face 網頁工具：老照片放大修復（模型 8.1GB 在雲端跑）。免裝、免費額度每天 5 分鐘 GPU、手機容量 0，開網頁就能用。2026-12-22 收錄。 | — |
 | [Qwen 2511+Flux.2 Klein](https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein) · 手機＋電腦 | Hugging Face 網頁工具：一句話改圖（模型 110GB 在雲端跑）。免裝、免費額度每天 5 分鐘 GPU、手機容量 0，開網頁就能用。2026-12-22 收錄。 | — |
 | [Ideogram 4.6](https://huggingface.co/spaces/ideogram-ai/ideogram-4.6) · 手機＋電腦 | Hugging Face 網頁工具：生圖、文字排版強（模型 38GB 在雲端跑）。免裝、免費額度每天 5 分鐘 GPU、手機容量 0，開網頁就能用。2026-12-22 收錄。 | — |
+| [rea-video](https://github.com/JuneYaooo/rea-video) ⭐21,683 · 電腦 | 逐鏡頭拆解爆款影片：判斷每鏡是實拍／AI生成／代碼做並給復刻方案，Python+ffmpeg，離線模式免費、視覺模型另付。Apache-2.0。來源 jackluos @jackluos3lpo 2026-12-25 彙整帖。只收藏未安裝，裝之前報權限。2026-12-25 收錄。 | 活躍 |
 ## 自媒體發布
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
