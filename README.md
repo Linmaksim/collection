@@ -93,6 +93,7 @@
 | [Awesome-muse-video-prompts-and-skills](https://github.com/imagineVid/Awesome-muse-video-prompts-and-skills) ⭐32 · 手機＋電腦 | 附出處的 Muse Video 提示詞庫：真實成片片段、時間一致性測試、運鏡工作流與多語言指南，每條連回原作者。只收藏未安裝。 | 活躍 |
 | [visual-skills](https://github.com/smixs/visual-skills) ⭐975 · 電腦 | 導演式 AI 視頻／圖片提示詞技能（Serge Shima，CC-BY-4.0 須註明出處）：video 技能管戲劇結構（情緒／鏡頭／收尾）＋Seedance／Kling／Veo 多模型語法，image 技能管 Nano Banana／GPT Image 提示詞與風格提取。已裝輕量文檔版（custom-skills/visual-skills，純路由＋參考索引，不帶腳本；style-roulette.py 已審純隨機抽風格）。2026-12-22 收錄。 | 活躍 |
 | [OpenAI 官方12 Skills](https://github.com/openai/skills) · 電腦 | OpenAI 官方公開的12個 Skills 整理（來源帖小洛 @lwssfxhj 2026-12-12）：skill-creator、game-studio、imagegen、hatch-pet、playwright、chatgpt-apps、jupyter-notebook、define-goal、security-best-practices、security-threat-model、openai-docs、screenshot。倉庫 openai/skills 與 openai/plugins（舊倉庫已停維護、部分需適配 Codex）。多數已有等價（技能製造／生圖／瀏覽器／截圖／目標拆解／數據分析），缺口候選 game-studio（AI遊戲開發）、hatch-pet（電子寵物）、security兩件（代碼安全審查）；chatgpt-apps／openai-docs 用不上。只收藏觀察，未安裝12個技能。 | 活躍 |
+| [muse-talk 語音角色指南](https://openaimaster.ai/muse-talk-skill-guide/) · 電腦 | 一句話建角色 Space 逐句出聲的 Muse 語音角色技能指南；語音模型 1.6–1.7GB、無唇形同步。只收藏・未安裝，等角色語音版再與 Fish Audio 對比（2026-12-31 收）。 | — |
 ## AI 程式與開發工具
 | 名稱 | 簡介 | 更新 |
 | --- | --- | --- |
